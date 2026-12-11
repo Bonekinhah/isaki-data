@@ -1,0 +1,3472 @@
+[
+  {
+    "id": "neighbor.3",
+    "name": "Glenn",
+    "image": "https://cdn.miracleparade.com/icons/0003Npc_Gelian_s.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/0003Npc_Gelian_s.png",
+    "description": "Glenn é o lojista da Loomi Co. por trás da Loja do Glenn, que começa como uma barraquinha e cresce até virar o armazém do planeta. Ele repõe o estoque todos os dias, compra quase tudo que você quiser vender e aceita colheitas pelo preço atual da Feira Verde, então é o vizinho que você mais vai visitar. Ele é tão pequeno que alcançar o próprio balcão já dá trabalho.",
+    "birthday": {
+      "day": 1,
+      "month": 5
+    },
+    "pronouns": "he",
+    "galaxy": null,
+    "unlock": null,
+    "shops": [
+      "shop.glenns-goods"
+    ],
+    "lovedGifts": [],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [
+      {
+        "title": "Presentes de Glenn",
+        "fields": [
+          [
+            "Presente de Aniversário do Glenn",
+            "No aniversário, em 1º de maio"
+          ],
+          [
+            "Bolo de Abacaxi Ensolarado",
+            "Dentro do presente: a receita"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Glenn",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• O dia mais importante do planeta"
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/glenn/",
+    "origin": "",
+    "routine": "",
+    "traits": "",
+    "friends": "",
+    "meet": "• Loja do Glenn\n• A loja do Glenn recebe produtos diferentes todos os dias, cobrindo tudo o que você precisa para a sua rotina.",
+    "lovedGiftsEntries": [],
+    "likedGiftsEntries": [],
+    "dislikedGiftsEntries": [],
+    "shopsEntries": [
+      {
+        "name": "Loja do Glenn",
+        "id": "shop.glenns-goods",
+        "image": null,
+        "detail": ""
+      }
+    ]
+  },
+  {
+    "id": "neighbor.5",
+    "name": "Elsasani",
+    "image": "https://cdn.miracleparade.com/icons/0005Npc_Shasha_mini.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/0005Npc_Shasha_mini.png",
+    "description": "Elsasani cuida da Estação do planeta e assume o volante sempre que você parte para o Mar Estelar, geralmente mais rápido do que os passageiros gostariam. Ela é brincalhona e adora pregar peças, e os outros vizinhos costumam falar dela com um misto de respeito e cautela.",
+    "birthday": {
+      "day": 14,
+      "month": 2
+    },
+    "pronouns": "she",
+    "galaxy": null,
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [
+      {
+        "title": "Presentes de Elsasani",
+        "fields": [
+          [
+            "Presente de Aniversário da Sani",
+            "No aniversário, em 14 de fevereiro"
+          ],
+          [
+            "Bolo Mousse de Frutas Vermelhas",
+            "Dentro do presente: a receita"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Elsasani",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• O dia mais importante do planeta\n• Te agradeço pela roupa\n• O presente quase esquecido\n• Noite de filme de terror"
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/elsasani/",
+    "origin": "",
+    "routine": "",
+    "traits": "",
+    "friends": "",
+    "meet": "• Estação planetária",
+    "lovedGiftsEntries": [],
+    "likedGiftsEntries": [],
+    "dislikedGiftsEntries": [],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.7",
+    "name": "Mors",
+    "image": "https://cdn.miracleparade.com/icons/0007Npc_Mors_s.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/0007Npc_Mors_s.png",
+    "description": "Mors, que todos conhecem como Dr. Mors, é o pesquisador que cuida da Omnigaleria. Leve para ele as criaturas, as colheitas e os outros achados que você coletar, e ele os identifica e acrescenta suas doações à galeria. Ele sabe um pouco de quase tudo e explica em uma velocidade que poucos vizinhos conseguem acompanhar.",
+    "birthday": {
+      "day": 8,
+      "month": 12
+    },
+    "pronouns": "he",
+    "galaxy": null,
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [
+      {
+        "title": "Presentes de Mors",
+        "fields": [
+          [
+            "Presente de Aniversário do Mors",
+            "No aniversário, em 8 de dezembro"
+          ],
+          [
+            "Pizza Rústica de Legumes",
+            "Dentro do presente: o prato"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Mors",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• Uma carta do Mors\n• Felicitações de aniversário para você"
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/mors/",
+    "origin": "",
+    "routine": "",
+    "traits": "",
+    "friends": "",
+    "meet": "• Ecocasa\n• Uma tenda com aparência simples, mas cheia do esforço e da paixão do Mors.\n• Omnigaleria\n• O interior da Omnigaleria é muito mais grandioso do que parece por fora. Ela é composta pelos habitats que o Mors montou com grande investimento para acomodar criaturas.",
+    "lovedGiftsEntries": [],
+    "likedGiftsEntries": [],
+    "dislikedGiftsEntries": [],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.11",
+    "name": "Manna",
+    "image": "https://cdn.miracleparade.com/icons/0011Npc_Manna_s.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/0011Npc_Manna_s.png",
+    "description": "Manna é uma atriz de ação que pratica Wing Chun e cresceu assistindo a filmes antigos de artes marciais na casa de chá onde trabalhava. Ela treina duro, leva o ofício a sério e ainda corre atrás da sua grande chance nas telas. Você pode conhecê-la no mapa estelar de Hexia.",
+    "birthday": {
+      "day": 22,
+      "month": 2
+    },
+    "pronouns": "she",
+    "galaxy": "Hexia",
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [
+      "furniture.2235",
+      "furniture.2236",
+      "furniture.2532"
+    ],
+    "likedGifts": [],
+    "dislikedGifts": [
+      "furniture.1637"
+    ],
+    "supplement": [
+      {
+        "title": "Níveis de afinidade e recompensas de Manna",
+        "fields": [
+          [
+            "Nv. 1",
+            "Tarefa de afinidade: Reencontre o vizinho no Mar Estelar"
+          ],
+          [
+            "Nv. 2",
+            "Tarefa de afinidade: \"Ho! Consertei o boneco de treino!\""
+          ],
+          [
+            "Nv. 3",
+            "Tarefa de afinidade: \"Treinamento de novos atores\""
+          ],
+          [
+            "Nv. 4",
+            "Tarefa de afinidade: \"Pãezinhos de pêssego da Manna, liquidação total!\""
+          ],
+          [
+            "Nv. 5",
+            "Tarefa de afinidade: \"De repente, uma estrela de tapete vermelho?\""
+          ],
+          [
+            "Nv. 6",
+            "Tarefa de afinidade: \"Olhar certeiro para o talento\"\nRecompensa: Treino de Wing Chun : Pode treinar Wing Chun com a Manna"
+          ],
+          [
+            "Nv. 7",
+            "Tarefa de afinidade: \"Reviravolta: tornando-se uma estrela das artes marciais\""
+          ]
+        ]
+      },
+      {
+        "title": "Presentes de Manna",
+        "fields": [
+          [
+            "Sementes de Lírio Branco",
+            "Quando vocês se conhecem"
+          ],
+          [
+            "Presente de Aniversário da Manna",
+            "No aniversário, em 22 de fevereiro"
+          ],
+          [
+            "Conjunto BFF Herói de Borla Vermelha",
+            "Conjunto combinando com Manna"
+          ],
+          [
+            "Pão de Pêssego com Crista Vermelha",
+            "A receita dela, compartilhada com você"
+          ]
+        ]
+      },
+      {
+        "title": "Jornada de Manna",
+        "fields": [
+          [
+            "18 metas com Manna. Completar todas dá",
+            "2.600 Pegadas e 50 Brotos de Luca ."
+          ],
+          [
+            "Primeiro encontro · Um encontro por acaso",
+            "O que fazer: Conheça Manna pela primeira vez\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Pequeno gesto",
+            "O que fazer: Enviar presentes para Manna\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Toque especial",
+            "O que fazer: Enviar presentes para Manna\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Presentes · Feito para você",
+            "O que fazer: Enviar presentes para Manna\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pedidos dos vizinhos · Prestatividade",
+            "O que fazer: Conclua 2 pedidos de vizinhos de Manna.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Atenção aos detalhes",
+            "O que fazer: Conclua 20 pedidos de vizinhos de Manna.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Dedicação total",
+            "O que fazer: Conclua 50 pedidos de vizinhos de Manna.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pousos na Astroilha · De mãos dadas",
+            "O que fazer: Pouse na astroilha com Manna 3 vezes.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Em sintonia",
+            "O que fazer: Pouse na astroilha com Manna 20 vezes.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Unidos como um só",
+            "O que fazer: Pouse na astroilha com Manna 50 vezes.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Conversas · Afinidade imediata",
+            "O que fazer: Comece 10 conversas com Manna\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Conversas · Sem segredos",
+            "O que fazer: Comece 30 conversas com Manna\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Conversas sinceras",
+            "O que fazer: Comece 50 conversas com Manna\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Coração a coração",
+            "O que fazer: Comece 100 conversas com Manna\nRecompensa: 400 Pegada"
+          ],
+          [
+            "Conversas · Espíritos irmãos",
+            "O que fazer: Comece 150 conversas com Manna\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Treino de Wing Chun · Iniciante em artes marciais",
+            "O que fazer: Pratique Wing Chun com Manna 3 vezes\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Treino de Wing Chun · Mestre respeitado",
+            "O que fazer: Pratique Wing Chun com Manna 20 vezes\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Treino de Wing Chun · Lenda viva",
+            "O que fazer: Pratique Wing Chun com Manna 50 vezes\nRecompensa: 10 Broto de Luca"
+          ]
+        ]
+      },
+      {
+        "title": "Casa de Manna",
+        "fields": [
+          [
+            "Etapa 1 — Quiosque de Capim da Manna",
+            "Quintal: 5 × 4\nInterior: 6 × 6\nComo conseguir: Alcance o nível de afinidade 3 com Manna."
+          ],
+          [
+            "Etapa 2 — Chalé Mestre dos Pessegueiros da Manna",
+            "Quintal: 5 × 4\nInterior: 8 × 8\nComo conseguir: Após conhecer o recanto da Manna, no dia seguinte encontre ela para conversar sobre as impressões das mudanças na casa.\nMateriais necessários\n• 15 × Tronco\n• 10 × Resina\n• 10 × Madeira de Ginkgo\n• 1 × Projeto do Chalé Mestre dos Pessegueiros"
+          ],
+          [
+            "A casa dos sonhos dela",
+            "Decorado com folhas e galhos, este chalé parece mais o refúgio de um mestre das artes marciais do que qualquer filme de ação. É exatamente o tipo de paraíso que a Manna sempre sonhou chamar de lar."
+          ],
+          [
+            "Pousada das artes marciais",
+            "Nível: Ritmo fácil\nO que ela pede: Até um quarto de descanso merece um toque de artes marciais!\nDesbloqueia: A partir da afinidade Nv. 6, depois que a casa dela for melhorada"
+          ],
+          [
+            "A Morada dos Heróis de que Falam as Lendas do Mundo das Artes Marciais.",
+            "Nível: Ritmo difícil\nO que ela pede: Que encanto terá a morada dos mestres lendários das artes marciais. “Uma casa fofinha... com um azul como o céu. Móveis feitos de tecido, macios, como se estivesse nas nuvens.”\nDesbloqueia: Depois que a Pousada das artes marciais for concluída com 3 estrelas"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Manna",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• Um presente \"desejado\"\n• Uma escolha do coração\n• Uma seleção do \"coração\"\n• Que todo ano tenha esse dia e muito mais\n• Itens adequados para você\n• Uma carta da Manna\n• Um brinde ao nosso encontro\n• O sol a pino, vermelho intenso\n• Mais profundo que o lago dos pessegueiros\n• Novo capítulo do filme da vida"
+          ]
+        ]
+      },
+      {
+        "title": "A história de Manna",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• 1. O Começo de uma Heroína\n• 2. A Mudança de uma Heroína\n• 3. A Ascensão de uma Heroína\n• 4. A Ação da Heroína\n• Dum-dum! Dum! Dum-badum-dum! Dum-dum! CRASH! — Que comece o show!"
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/manna/",
+    "origin": "O Planeta da Manna, Hexia",
+    "routine": "Sai 7h–8h, volta para casa 22h–23h",
+    "traits": "• Especialista em mineração\n• Especialista em cortar árvore\n• Entusiasta de exploração de praia",
+    "friends": "",
+    "meet": "Você pode conhecê-la no mapa estelar de Hexia.",
+    "lovedGiftsEntries": [
+      {
+        "name": "Boneco de Treino Mestre dos Pessegueiros",
+        "id": "furniture.2235",
+        "image": "https://cdn.miracleparade.com/icons/2235_Furn_1606dimian_taolinxiafengmurenzhuang_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Estacas de Ameixeira Mestre dos Pessegueiros",
+        "id": "furniture.2236",
+        "image": "https://cdn.miracleparade.com/icons/2236_Furn_1606dimian_taolinxiafengmeihuazhuang_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Projetor Profissional",
+        "id": "furniture.2532",
+        "image": "https://cdn.miracleparade.com/icons/2532_Furn_1301dianqi_zhuanyefangyingji_b.webp",
+        "detail": ""
+      }
+    ],
+    "likedGiftsEntries": [
+      {
+        "name": "Preto",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Branco",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "dislikedGiftsEntries": [
+      {
+        "name": "Lixo Reciclável Creme",
+        "id": "furniture.1637",
+        "image": "https://cdn.miracleparade.com/icons/1637_Furn_601richang_qianhuangxunhuanhuishouxiang_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Pimenta",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.12",
+    "name": "Medowlyn",
+    "image": "https://cdn.miracleparade.com/icons/npc_12_s.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/npc_12_s.png",
+    "description": "Medowlyn é uma designer de bichinhos de pelúcia que tem um fraco por tudo que é fofinho. Ela costura as pelúcias à mão e as envia pelo Mar Estelar para que criem novas memórias com quem as receber, e vive pedindo fotos e pequenos achados para inspirar a próxima criação.",
+    "birthday": {
+      "day": 5,
+      "month": 7
+    },
+    "pronouns": "she",
+    "galaxy": "Norvan",
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [
+      "forage.50000",
+      "forage.1160515",
+      "recipe.2010322",
+      "furniture.1861"
+    ],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [
+      {
+        "title": "Níveis de afinidade e recompensas de Medowlyn",
+        "fields": [
+          [
+            "Nv. 1",
+            "Tarefa de afinidade: Reencontre o vizinho no Mar Estelar"
+          ],
+          [
+            "Nv. 2",
+            "Tarefa de afinidade: O bichinho de pelúcia fugitivo no chá da tarde\nRecompensa: Troca de bichinho de pelúcia : Você pode trocar InspiraCards por bichinhos de pelúcia com a Medowlyn"
+          ],
+          [
+            "Nv. 3",
+            "Tarefa de afinidade: Encontro com incontáveis memórias"
+          ],
+          [
+            "Nv. 4",
+            "Tarefa de afinidade: Mééé! É eletricidade estática!"
+          ],
+          [
+            "Nv. 5",
+            "Tarefa de afinidade: Esconde-esconde com pelúcias"
+          ],
+          [
+            "Nv. 6",
+            "Tarefa de afinidade: Montanha de pelúcias amnésicas"
+          ],
+          [
+            "Nv. 7",
+            "Tarefa de afinidade: Festa do chá de mistério das pelúcias"
+          ]
+        ]
+      },
+      {
+        "title": "Presentes de Medowlyn",
+        "fields": [
+          [
+            "Quando vocês se conhecem",
+            "—"
+          ],
+          [
+            "Semente de Margarida Branca",
+            "Quando vocês se conhecem"
+          ],
+          [
+            "Sementes de Margarida Amarela",
+            "Quando vocês se conhecem"
+          ],
+          [
+            "Sementes de Rosa Lunar Azul",
+            "Quando vocês se conhecem"
+          ],
+          [
+            "Presente de Aniversário da Medowlyn",
+            "No aniversário, em 5 de julho"
+          ],
+          [
+            "Conjunto BFF Nuvens de Algodão",
+            "Conjunto combinando com Medowlyn"
+          ],
+          [
+            "Biscoitinho Nuvem",
+            "A receita dela, compartilhada com você"
+          ]
+        ]
+      },
+      {
+        "title": "Lembranças de Medowlyn",
+        "fields": [
+          [
+            "Nv. 1",
+            "Lembrança: InspiraCard: Papel de Parede Savana Dourada"
+          ],
+          [
+            "Nv. 2",
+            "Lembrança: 100 Dindim"
+          ],
+          [
+            "Nv. 3",
+            "Lembrança: InspiraCard: Piso Savana Dourada"
+          ],
+          [
+            "Nv. 4",
+            "Lembrança: 100 Dindim"
+          ],
+          [
+            "Nv. 5",
+            "Lembrança: Ação: Animar"
+          ],
+          [
+            "Nv. 6",
+            "Lembrança: Selo Estelar Ecoante"
+          ]
+        ]
+      },
+      {
+        "title": "Jornada de Medowlyn",
+        "fields": [
+          [
+            "18 metas com Medowlyn. Completar todas dá",
+            "2.600 Pegadas e 50 Brotos de Luca ."
+          ],
+          [
+            "Primeiro encontro · Um encontro por acaso",
+            "O que fazer: Conheça Medowlyn pela primeira vez\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Pequeno gesto",
+            "O que fazer: Enviar presentes para Medowlyn\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Toque especial",
+            "O que fazer: Enviar presentes para Medowlyn\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Presentes · Feito para você",
+            "O que fazer: Enviar presentes para Medowlyn\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pedidos dos vizinhos · Prestatividade",
+            "O que fazer: Conclua 2 pedidos de vizinhos de Medowlyn.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Atenção aos detalhes",
+            "O que fazer: Conclua 20 pedidos de vizinhos de Medowlyn.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Dedicação total",
+            "O que fazer: Conclua 50 pedidos de vizinhos de Medowlyn.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pousos na Astroilha · De mãos dadas",
+            "O que fazer: Pouse na astroilha com Medowlyn 3 vezes.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Em sintonia",
+            "O que fazer: Pouse na astroilha com Medowlyn 20 vezes.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Unidos como um só",
+            "O que fazer: Pouse na astroilha com Medowlyn 50 vezes.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Conversas · Afinidade imediata",
+            "O que fazer: Comece 10 conversas com Medowlyn\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Conversas · Sem segredos",
+            "O que fazer: Comece 30 conversas com Medowlyn\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Conversas sinceras",
+            "O que fazer: Comece 50 conversas com Medowlyn\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Coração a coração",
+            "O que fazer: Comece 100 conversas com Medowlyn\nRecompensa: 400 Pegada"
+          ],
+          [
+            "Conversas · Espíritos irmãos",
+            "O que fazer: Comece 150 conversas com Medowlyn\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Bichinho de Pelúcia · Um presente Fofolar",
+            "O que fazer: Troque bichinhos de pelúcia com Medowlyn\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Bichinho de Pelúcia · Gestos fofinho",
+            "O que fazer: Troque bichinhos de pelúcia com Medowlyn\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Bichinho de Pelúcia · Momentos queridos com bichinho de pelúcia",
+            "O que fazer: Troque bichinhos de pelúcia com Medowlyn\nRecompensa: 10 Broto de Luca"
+          ]
+        ]
+      },
+      {
+        "title": "Casa de Medowlyn",
+        "fields": [
+          [
+            "Etapa 1 — Quiosque de Capim da Medowlyn",
+            "Quintal: 5 × 4\nInterior: 6 × 6\nComo conseguir: Alcance o nível de afinidade 3 com Medowlyn."
+          ],
+          [
+            "Etapa 2 — Chalé de Descanso Felpudo da Medowlyn",
+            "Quintal: 5 × 4\nInterior: 8 × 8\nComo conseguir: Após conhecer o recanto da Medowlyn, encontre a ela no dia seguinte e converse sobre as impressões dela com as mudanças na casa.\nMateriais necessários\n• 10 × Resina\n• 10 × Quartzo\n• 15 × Madeira de Abeto\n• 1 × Projeto do Chalé Pelúcia de Descanso"
+          ],
+          [
+            "A casa dos sonhos dela",
+            "Uma casa fofa como uma nuvem, imaginada pela Medowlyn enquanto ela olhava para o céu. Aqui, você pode viver junto com os bichinhos de pelúcia \"felpudos\"."
+          ],
+          [
+            "Sala de Descanso Fofa e Macia",
+            "Nível: Ritmo fácil\nO que ela pede: Um cantinho bem iluminado, decorado com plantas, é perfeito para relaxar com os bichinhos de pelúcia, mééé!\nDesbloqueia: A partir da afinidade Nv. 6, depois que a casa dela for melhorada"
+          ],
+          [
+            "Um Sonho de Chá da Tarde Fofinho",
+            "Nível: Ritmo difícil\nO que ela pede: O sonho de relaxar e tomar um chá da tarde com um bichinho de pelúcia... “Uma casa fofinha... com um azul como o céu. Móveis feitos de tecido, macios, como se estivesse nas nuvens.”\nDesbloqueia: Depois que a Sala de Descanso Fofa e Macia for concluída com 3 estrelas"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Medowlyn",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• (seu nome), sua Mochila está cheia\n• Um móvel de presente de livre escolha\n• Um móvel de presente com um toque especial\n• Um móvel de presente perfeitamente fabricado\n• Um espaço fofinhooo reservado pra você\n• Fofinhooo! Feliz aniversário!\n• Inspiração que transborda ao ser guardada\n• Novas e maravilhosas memórias com meu \"caixinha de bichinho de pelúcia\"\n• Caixinha de bichinhos de pelúcia, lembranças lindas... fofinhooo!\n• Caixinha de pelúcia e cem dias de memórias!\n• Mais um ano fofinho!\n• Que fofinhooo, mais um ano"
+          ]
+        ]
+      },
+      {
+        "title": "A história de Medowlyn",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• 1. Antes do Baile, Nenhum Fio Fora do Lugar\n• 2. Bolas de Lã Travessas\n• 3. Um Jardim de Pelúcias Desengonçadas\n• 4. O Pelúcia Fugitivo\n• Era a véspera da cerimônia de maioridade da Medowlyn. Quando as criadas abriram a porta, encontraram-na já trabalhando, dando os últimos retoques nos preparativos para o Baile dos Penteados. Como a tradição exigia, seu cabelo estava penteado à perfeição— Nenhum fio fora do lugar. Nem um a mais, nem um a menos."
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/medowlyn/",
+    "origin": "Planetin de Sal de Cerejeira, Norvan",
+    "routine": "Sai 7h–8h, volta para casa 22h–23h",
+    "traits": "• Entusiasta de cortar árvore\n• Entusiasta caçadora de insetos\n• Especialista em colheita",
+    "friends": "• Rebella\n• Yunguo",
+    "meet": "",
+    "lovedGiftsEntries": [
+      {
+        "name": "Grama Silvestre",
+        "id": "forage.50000",
+        "image": "https://cdn.miracleparade.com/icons/50000_Item_299Qita_zacaoxianwei_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Roupão do Luar Sonolento",
+        "id": "forage.1160515",
+        "image": "https://cdn.miracleparade.com/icons/60515_P_dress_903mianyueshuipao_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Biscoitinho Nuvem",
+        "id": "recipe.2010322",
+        "image": "https://cdn.miracleparade.com/icons/2010322_GameplayEntity_Cook_yunduoxiaobinggan_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Bichinho de Pelúcia Doces Nuvens",
+        "id": "furniture.1861",
+        "image": "https://cdn.miracleparade.com/icons/1861_Furn_302dabaijian_maorongtiankongwanou_b.webp",
+        "detail": ""
+      }
+    ],
+    "likedGiftsEntries": [
+      {
+        "name": "Bichinho de Pelúcia",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Azul",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Branco",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Vestido",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Flores",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "dislikedGiftsEntries": [
+      {
+        "name": "Metal",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Criatura Costeira",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.16",
+    "name": "Trixie",
+    "image": "https://cdn.miracleparade.com/icons/0016Npc_Queke_s.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/0016Npc_Queke_s.png",
+    "description": "Trixie é a âncora estagiária de notícias do planeta. Ela apresenta as Notícias da Onda Curta com seu assistente, fala do tempo e dos acontecimentos do dia e entrevista os vizinhos para suas matérias enquanto se prepara para passar na avaliação de locutora.",
+    "birthday": {
+      "day": 1,
+      "month": 4
+    },
+    "pronouns": "she",
+    "galaxy": null,
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [
+      {
+        "title": "Presentes de Trixie",
+        "fields": [
+          [
+            "Presente de Aniversário da Trixie",
+            "No aniversário, em 1º de abril"
+          ],
+          [
+            "Pudim de Arroz",
+            "Dentro do presente: o prato"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Trixie",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• Tcharam! Carta da Carruagem dos Milagres"
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/trixie/",
+    "origin": "",
+    "routine": "",
+    "traits": "",
+    "friends": "",
+    "meet": "",
+    "lovedGiftsEntries": [],
+    "likedGiftsEntries": [],
+    "dislikedGiftsEntries": [],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.501",
+    "name": "Kookoo",
+    "image": "/art/kookoo.svg",
+    "full": null,
+    "description": "Kookoo é um robô em forma de ovo que trabalha como assistente da Trixie nas Notícias da Onda Curta.",
+    "birthday": null,
+    "pronouns": "they",
+    "galaxy": null,
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [],
+    "sourceUrl": "",
+    "origin": "",
+    "routine": "",
+    "traits": "",
+    "friends": "",
+    "meet": "",
+    "lovedGiftsEntries": [],
+    "likedGiftsEntries": [],
+    "dislikedGiftsEntries": [],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.1005",
+    "name": "Frostia",
+    "image": "https://cdn.miracleparade.com/icons/Img_Common_Npc_Avatar1005.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/Img_Common_Npc_Avatar1005.png",
+    "description": "Frostia é uma observadora de estrelas quieta, da Academia do Véu, fácil de reconhecer pelas três caudas de brilho suave. Ela passa as noites ao telescópio traçando os caminhos das estrelas e chegou ao planeta depois de muito tempo viajando, em busca de um lugar para descansar.",
+    "birthday": {
+      "day": 9,
+      "month": 9
+    },
+    "pronouns": "she",
+    "galaxy": null,
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [],
+    "sourceUrl": "",
+    "origin": "",
+    "routine": "",
+    "traits": "",
+    "friends": "",
+    "meet": "",
+    "lovedGiftsEntries": [],
+    "likedGiftsEntries": [],
+    "dislikedGiftsEntries": [],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.1007",
+    "name": "Mobai",
+    "image": "https://cdn.miracleparade.com/icons/1007Npc_Mobai_s.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/1007Npc_Mobai_s.png",
+    "description": "Mobai trabalha para a Loomi Co. e é o primeiro vizinho a dar as boas-vindas a você, chegando com um bule do seu chá famoso pela estranheza. Ele cuida da moradia dos recém-chegados, ajuda o planeta a passar de acampamento a uma cidade de verdade e organiza eventos sazonais, como o Festival Estelar e os fogos de artifício da vizinhança.",
+    "birthday": {
+      "day": 19,
+      "month": 2
+    },
+    "pronouns": "he",
+    "galaxy": null,
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [
+      {
+        "title": "Presentes de Mobai",
+        "fields": [
+          [
+            "Presente de Aniversário do Mobai",
+            "No aniversário, em 19 de fevereiro"
+          ],
+          [
+            "Bolo de Trigo com Sabor Original",
+            "Dentro do presente: a receita"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Mobai",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• O dia mais importante do planeta"
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/mobai/",
+    "origin": "",
+    "routine": "",
+    "traits": "",
+    "friends": "",
+    "meet": "",
+    "lovedGiftsEntries": [],
+    "likedGiftsEntries": [],
+    "dislikedGiftsEntries": [],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.1008",
+    "name": "Rebella",
+    "image": "https://cdn.miracleparade.com/icons/Img_Common_Npc_Avatar1008.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/Img_Common_Npc_Avatar1008.png",
+    "description": "Rebella é uma artesã de gemas da Rua das Gemas que nunca encontrou uma regra que quisesse seguir. Entregue a ela uma Pedra Misteriosa, e ela vai adivinhar a qualidade e depois quebrá-la para tirar os minerais de dentro. Ela coleciona pedrinhas de todo tipo e está sempre atrás da próxima que brilhe.",
+    "birthday": {
+      "day": 9,
+      "month": 2
+    },
+    "pronouns": "she",
+    "galaxy": "Norvan",
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [
+      "forage.30131",
+      "recipe.2010058"
+    ],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [
+      {
+        "title": "Níveis de afinidade e recompensas de Rebella",
+        "fields": [
+          [
+            "Nv. 1",
+            "Tarefa de afinidade: Reencontre o vizinho no Mar Estelar"
+          ],
+          [
+            "Nv. 2",
+            "Tarefa de afinidade: Decoração de minério, respire o ar livre"
+          ],
+          [
+            "Nv. 3",
+            "Tarefa de afinidade: A rotina estranha dos tesouros"
+          ],
+          [
+            "Nv. 4",
+            "Tarefa de afinidade: Uma noite de terror feliz\nRecompensa: Pedras da Sorte : Jogar Adivinhe a Pedra com Rebella"
+          ],
+          [
+            "Nv. 5",
+            "Tarefa de afinidade: A garota e as regras"
+          ],
+          [
+            "Nv. 6",
+            "Tarefa de afinidade: Quando o Insetário estava em crise"
+          ],
+          [
+            "Nv. 7",
+            "Tarefa de afinidade: Local do retorno"
+          ]
+        ]
+      },
+      {
+        "title": "Presentes de Rebella",
+        "fields": [
+          [
+            "Semente da Árvore de Bordo",
+            "Quando vocês se conhecem"
+          ],
+          [
+            "Presente de Aniversário da Rebella",
+            "No aniversário, em 9 de fevereiro"
+          ],
+          [
+            "Conjunto BFF Estilo Rasgado",
+            "Conjunto combinando com Rebella"
+          ],
+          [
+            "Churrasco de Carnemelos",
+            "A receita dela, compartilhada com você"
+          ]
+        ]
+      },
+      {
+        "title": "Lembranças de Rebella",
+        "fields": [
+          [
+            "Nv. 2",
+            "Lembrança: 100 Dindim"
+          ],
+          [
+            "Nv. 4",
+            "Lembrança: 100 Dindim"
+          ],
+          [
+            "Nv. 5",
+            "Lembrança: Ação: Conduzir"
+          ],
+          [
+            "Nv. 6",
+            "Lembrança: Ondas Fluorescentes"
+          ]
+        ]
+      },
+      {
+        "title": "Jornada de Rebella",
+        "fields": [
+          [
+            "18 metas com Rebella. Completar todas dá",
+            "2.600 Pegadas e 50 Brotos de Luca ."
+          ],
+          [
+            "Primeiro encontro · Um encontro por acaso",
+            "O que fazer: Conheça Rebella pela primeira vez\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Pequeno gesto",
+            "O que fazer: Enviar presentes para Rebella\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Toque especial",
+            "O que fazer: Enviar presentes para Rebella\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Presentes · Feito para você",
+            "O que fazer: Enviar presentes para Rebella\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pedidos dos vizinhos · Prestatividade",
+            "O que fazer: Conclua 2 pedidos de vizinhos de Rebella.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Atenção aos detalhes",
+            "O que fazer: Conclua 20 pedidos de vizinhos de Rebella.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Dedicação total",
+            "O que fazer: Conclua 50 pedidos de vizinhos de Rebella.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pousos na Astroilha · De mãos dadas",
+            "O que fazer: Pouse na astroilha com Rebella 3 vezes.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Em sintonia",
+            "O que fazer: Pouse na astroilha com Rebella 20 vezes.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Unidos como um só",
+            "O que fazer: Pouse na astroilha com Rebella 50 vezes.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Conversas · Afinidade imediata",
+            "O que fazer: Comece 10 conversas com Rebella\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Conversas · Sem segredos",
+            "O que fazer: Comece 30 conversas com Rebella\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Conversas sinceras",
+            "O que fazer: Comece 50 conversas com Rebella\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Coração a coração",
+            "O que fazer: Comece 100 conversas com Rebella\nRecompensa: 400 Pegada"
+          ],
+          [
+            "Conversas · Espíritos irmãos",
+            "O que fazer: Comece 150 conversas com Rebella\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Quebra de pedras · Minério Humilde",
+            "O que fazer: Quebre pedras com Rebella 3 vezes\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Quebra de pedras · Ambições Minerais",
+            "O que fazer: Quebre pedras com Rebella 20 vezes\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Quebra de pedras · Minérios Naturais",
+            "O que fazer: Quebre pedras com Rebella 50 vezes\nRecompensa: 10 Broto de Luca"
+          ]
+        ]
+      },
+      {
+        "title": "Casa de Rebella",
+        "fields": [
+          [
+            "Etapa 1 — Quiosque de Capim da Rebella",
+            "Quintal: 5 × 4\nInterior: 6 × 6\nComo conseguir: Alcance o nível de afinidade 3 com Rebella."
+          ],
+          [
+            "Etapa 2 — Casa no Deserto de Fluorita da Rebella",
+            "Quintal: 5 × 4\nInterior: 8 × 8\nComo conseguir: Após conhecer o recanto da Rebella, encontre ela no dia seguinte para conversar sobre as impressões das mudanças na casa.\nMateriais necessários\n• 10 × Resina\n• 10 × Minério de Ferro\n• 10 × Quartzo\n• 1 × Projeto do Chalé dos Campos de Fluorita"
+          ],
+          [
+            "A casa dos sonhos dela",
+            "Uma casa construída com fluorita, a favorita da Rebella, com tufos felpudos de grama crescendo no telhado e a luz do sol refratada por sinos de vento de fluorita dançando na janela."
+          ],
+          [
+            "Sala de Exibição dos Tesouros",
+            "Nível: Ritmo fácil\nO que ela pede: A minha coleção de pedras em casa está crescendo cada vez mais... seria ótimo ter um espaço dedicado só pra exibi-las.\nDesbloqueia: A partir da afinidade Nv. 6, depois que a casa dela for melhorada"
+          ],
+          [
+            "Chalé Fluorita",
+            "Nível: Ritmo difícil\nO que ela pede: Olha só pra casa de pedra, brilhando como um cristal. Acho que precisa de uma reforma interior, concorda?\nDesbloqueia: Depois que a Sala de Exibição dos Tesouros for concluída com 3 estrelas"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Rebella",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• (seu nome), sua Mochila está cheia\n• Sobrevivente de uma pedrinha voadora\n• O presente perfeito do futuro\n• Um presente que vale mais do que uma refeição\n• Rawr! É seu aniversário\n• Meu tesouro, divido com você\n• Rawr, vamos!\n• Só podia ser você, colega!\n• Você é a vida que eu sempre quis!\n• Meu amigo é o melhor!\n• Comemoração de aniversário, rawr!\n• Mal posso esperar pelo próximo aniversário cheio de comidas deliciosas"
+          ]
+        ]
+      },
+      {
+        "title": "A história de Rebella",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• 1. A Garota e as Regras\n• 2. Sonhos no Teto de um Carro\n• 3. Um Suspiro no Vento\n• 4. Obelisco e Despedida\n• \"Pare!!!\" De vez em quando, um grito assim quebrava a paz da Rua das Gemas. Antes que se percebesse, uma onda de caos se espalhava pela rua, e todos sabiam — a garota sempre rebelde tinha aprontado de novo."
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/rebella/",
+    "origin": "Planetin de Fluorita, Norvan",
+    "routine": "Sai 7h–8h, volta para casa 22h–23h",
+    "traits": "• Especialista em mineração\n• Entusiasta de pesca\n• Entusiasta de exploração de praia\n• Colheita",
+    "friends": "Medowlyn",
+    "meet": "",
+    "lovedGiftsEntries": [
+      {
+        "name": "Minério Fluidouro",
+        "id": "forage.30131",
+        "image": "https://cdn.miracleparade.com/icons/30131_Item_202OreRes_jinhongshi_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Costela de Cogumelo Gigante na Brasa",
+        "id": "recipe.2010058",
+        "image": "https://cdn.miracleparade.com/icons/2010058_GameplayEntity_Cook_hongzhadagurou_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Churrasco de Carnemelos",
+        "id": "meals:Bbq Meatshrooms",
+        "image": null,
+        "detail": "Prato da casa dela"
+      }
+    ],
+    "likedGiftsEntries": [
+      {
+        "name": "Verde",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Pedra",
+        "id": "forage.30128",
+        "image": "https://cdn.miracleparade.com/icons/30128_Item_202OreRes_suishi_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Ciano",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Prato de Carne",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Geladeira",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "dislikedGiftsEntries": [
+      {
+        "name": "Vegetariano",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Clássico",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Plástico",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.1009",
+    "name": "Isaki",
+    "image": "https://cdn.miracleparade.com/icons/Img_Common_Npc_Avatar1009.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/Img_Common_Npc_Avatar1009.png",
+    "description": "Isaki é um treinador de besouros que vai a todo lugar com seu parceiro, o besouro kabuto Daikabutomaru. Ele era uma criança tímida, e foi treinando ao lado do besouro que encontrou coragem. É educado até demais e raramente resiste a uma boa exposição de insetos. Você pode conhecê-lo no mapa estelar de Hexia.",
+    "birthday": {
+      "day": 22,
+      "month": 7
+    },
+    "pronouns": "he",
+    "galaxy": "Hexia",
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [
+      "insetos:insetos-036",
+      "furniture.1413",
+      "furniture.1599",
+      "recipe.2010057"
+    ],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [
+      {
+        "title": "Níveis de afinidade e recompensas de Isaki",
+        "fields": [
+          [
+            "Nv. 1",
+            "Tarefa de afinidade: Reencontre o vizinho no Mar Estelar"
+          ],
+          [
+            "Nv. 2",
+            "Tarefa de afinidade: Cadê você, Daikabutomaru?"
+          ],
+          [
+            "Nv. 3",
+            "Tarefa de afinidade: Comer para poder crescer!"
+          ],
+          [
+            "Nv. 4",
+            "Tarefa de afinidade: Um atalho pra capturar o Kabutomaru?"
+          ],
+          [
+            "Nv. 5",
+            "Tarefa de afinidade: Pescar tudo, menos peixe?"
+          ],
+          [
+            "Nv. 6",
+            "Tarefa de afinidade: O Daikabutomaru fugiu?!"
+          ],
+          [
+            "Nv. 7",
+            "Tarefa de afinidade: Duelo épico de besouros!"
+          ]
+        ]
+      },
+      {
+        "title": "Presentes de Isaki",
+        "fields": [
+          [
+            "Quando vocês se conhecem",
+            "—"
+          ],
+          [
+            "Presente de Aniversário do Isaki",
+            "No aniversário, em 22 de julho"
+          ],
+          [
+            "Conjunto BFF Brotinhos",
+            "Conjunto combinando com Isaki"
+          ],
+          [
+            "Bolinho de Kabuto",
+            "A receita dele, compartilhada com você"
+          ]
+        ]
+      },
+      {
+        "title": "Lembranças de Isaki",
+        "fields": [
+          [
+            "Nv. 1",
+            "Lembrança: InspiraCard: Painel de Parede Agrevento"
+          ],
+          [
+            "Nv. 2",
+            "Lembrança: 100 Dindim"
+          ],
+          [
+            "Nv. 3",
+            "Lembrança: InspiraCard: Piso Taboa Agrevento"
+          ],
+          [
+            "Nv. 4",
+            "Lembrança: 100 Dindim"
+          ],
+          [
+            "Nv. 5",
+            "Lembrança: Ação: Transformar"
+          ],
+          [
+            "Nv. 6",
+            "Lembrança: Emblema de Patinha"
+          ]
+        ]
+      },
+      {
+        "title": "Jornada de Isaki",
+        "fields": [
+          [
+            "18 metas com Isaki. Completar todas dá",
+            "2.600 Pegadas e 50 Brotos de Luca ."
+          ],
+          [
+            "Primeiro encontro · Um encontro por acaso",
+            "O que fazer: Conheça Isaki pela primeira vez\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Pequeno gesto",
+            "O que fazer: Enviar presentes para Isaki\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Toque especial",
+            "O que fazer: Enviar presentes para Isaki\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Presentes · Feito para você",
+            "O que fazer: Enviar presentes para Isaki\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pedidos dos vizinhos · Prestatividade",
+            "O que fazer: Conclua 2 pedidos de vizinhos de Isaki.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Atenção aos detalhes",
+            "O que fazer: Conclua 20 pedidos de vizinhos de Isaki.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Dedicação total",
+            "O que fazer: Conclua 50 pedidos de vizinhos de Isaki.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pousos na Astroilha · De mãos dadas",
+            "O que fazer: Pouse na astroilha com Isaki 3 vezes.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Em sintonia",
+            "O que fazer: Pouse na astroilha com Isaki 20 vezes.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Unidos como um só",
+            "O que fazer: Pouse na astroilha com Isaki 50 vezes.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Conversas · Afinidade imediata",
+            "O que fazer: Comece 10 conversas com Isaki\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Conversas · Sem segredos",
+            "O que fazer: Comece 30 conversas com Isaki\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Conversas sinceras",
+            "O que fazer: Comece 50 conversas com Isaki\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Coração a coração",
+            "O que fazer: Comece 100 conversas com Isaki\nRecompensa: 400 Pegada"
+          ],
+          [
+            "Conversas · Espíritos irmãos",
+            "O que fazer: Comece 150 conversas com Isaki\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Lutas de besouros · Novato da luta de besouros",
+            "O que fazer: Complete Lutas de Besouros com Isaki\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Lutas de besouros · Treinadores de Besouros",
+            "O que fazer: Complete Lutas de Besouros com Isaki\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Lutas de besouros · Mestre Treinador de Luta de Besouros",
+            "O que fazer: Complete Lutas de Besouros com Isaki\nRecompensa: 10 Broto de Luca"
+          ]
+        ]
+      },
+      {
+        "title": "Casa de Isaki",
+        "fields": [
+          [
+            "Etapa 1 — Quiosque de Capim do Isaki",
+            "Quintal: 5 × 4\nInterior: 6 × 6\nComo conseguir: Alcance o nível de afinidade 3 com Isaki."
+          ],
+          [
+            "Etapa 2 — Chalé Recanto dos Insetos do Isaki",
+            "Quintal: 5 × 4\nInterior: 8 × 8\nComo conseguir: Após conhecer o recanto do Isaki, encontre ele no dia seguinte para conversar sobre as impressões dele com as mudanças na casa.\nMateriais necessários\n• 10 × Resina\n• 10 × Minério de Ferro\n• 20 × Lasca de Madeira\n• 1 × Projeto do Chalé Recanto dos Insetos"
+          ],
+          [
+            "A casa dos sonhos dele",
+            "Uma casa acolhedora com um charme natural, decorada com plantas verdejantes que os insetos adoram e com uma lanterna pendurada na porta para guiar o Daikabutomaru de volta ao seu lar."
+          ],
+          [
+            "Casa dos Sabores Naturais",
+            "Nível: Ritmo fácil\nO que ele pede: O que aconteceria se a gente trouxesse os sabores da natureza para dentro de casa?\nDesbloqueia: A partir da afinidade Nv. 6, depois que a casa dele for melhorada"
+          ],
+          [
+            "Casa do Naturalista Kokoro Ichiryu",
+            "Nível: Ritmo difícil\nO que ele pede: Eu quero... uma \"Casa do Naturalista Kokoro Ichiryu\" confortável. “Eu quero sentir o cheiro de madeira em casa e ver aquele laranja-amarelado igual ao sol, como se estivesse na natureza, hm!”\nDesbloqueia: Depois que a Casa dos Sabores Naturais for concluída com 3 estrelas"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Isaki",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• Um presente útil\n• Um presente prático\n• Presente especialmente escolhido\n• Um presente do coração\n• Feliz aniversário, pode crer!\n• Coloque tudo na caixa AeroPost\n• Amigo do coração!\n• Melhor amigo do coração!\n• Melhor amigo do coração!\n• Amigo do coração, uma recordação de aniversário\n• Um passo a mais em direção a ser um herói!"
+          ]
+        ]
+      },
+      {
+        "title": "A história de Isaki",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• 1. O Herói Fracote e Confuso\n• 2. O Herói Fracote e Seu Amigo\n• 3. O Herói Fracote e o Desafio\n• 4. Herói Fracote, Avança!\n• \"Hehehe. Acha que pode me deter com todos esses ferimentos?\" \"O mal prevalecerá no mundo. Desista, fracote.\" \"Hunf.\" \"Ah? Mesmo agora, você continua resistindo?\""
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/isaki/",
+    "origin": "Planetin das Montanhas e Campos, Hexia",
+    "routine": "Sai 7h–8h, volta para casa 22h–23h",
+    "traits": "• Entusiasta da mineração\n• Entusiasta de cortar árvore\n• Pesca\n• Mestra caçadora de insetos",
+    "friends": "• Dorjelang\n• Msafiri",
+    "meet": "Você pode conhecê-lo no mapa estelar de Hexia.",
+    "lovedGiftsEntries": [
+      {
+        "name": "Besouro Kabuto",
+        "id": "insetos:insetos-036",
+        "image": "https://cdn.miracleparade.com/icons/44052_Cre_4insect_dujiaoxian_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Casa de Cachorro Rústica",
+        "id": "furniture.1413",
+        "image": "https://cdn.miracleparade.com/icons/1413_Furn_601richang_yeququanwu_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Estátua Daikabutomaru de Ouro",
+        "id": "furniture.1599",
+        "image": "https://cdn.miracleparade.com/icons/1599_Furn_301xiaobaijian_huangjindadouwandiaoxiang_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Bolinho de Kabuto",
+        "id": "recipe.2010057",
+        "image": "https://cdn.miracleparade.com/icons/2010057_GameplayEntity_Cook_dujiaoxianmimianbao_b.webp",
+        "detail": ""
+      }
+    ],
+    "likedGiftsEntries": [
+      {
+        "name": "Besouro",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Amarelo",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Decoração urbana",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Esporte",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Madeira",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "dislikedGiftsEntries": [
+      {
+        "name": "Criatura Aquática",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Clássico",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.1010",
+    "name": "Yunguo",
+    "image": "https://cdn.miracleparade.com/icons/Img_Common_Npc_Avatar1010.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/Img_Common_Npc_Avatar1010.png",
+    "description": "Yunguo é uma cultivadora que aprendeu a plantar na horta da avó e nunca mais parou. Ela é tímida e fica corada à toa, mas é paciente com sementes e terra e adora conversar sobre plantações. Você pode conhecê-la no mapa estelar de Hexia.",
+    "birthday": {
+      "day": 19,
+      "month": 9
+    },
+    "pronouns": "she",
+    "galaxy": "Hexia",
+    "unlock": "Encontrado no início do tutorial",
+    "shops": [],
+    "lovedGifts": [
+      "recipe.2010062",
+      "recipe.2010056",
+      "forage.30161",
+      "forage.30109"
+    ],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [
+      {
+        "title": "Níveis de afinidade e recompensas de Yunguo",
+        "fields": [
+          [
+            "Nv. 2",
+            "Tarefa de afinidade: O desejo da Yunguo"
+          ],
+          [
+            "Nv. 3",
+            "Tarefa de afinidade: O primeiro passo para uma vida independente"
+          ],
+          [
+            "Nv. 4",
+            "Tarefa de afinidade: O talismã e o peixe"
+          ],
+          [
+            "Nv. 5",
+            "Tarefa de afinidade: Receita de fertilizante difícil de escrever\nRecompensa: Regar plantações : Yunguo pode ajudar a regar as plantações do planeta"
+          ],
+          [
+            "Nv. 6",
+            "Tarefa de afinidade: Uma Yunguo derrotada"
+          ],
+          [
+            "Nv. 7",
+            "Tarefa de afinidade: Uma colheita de esforço coletivo"
+          ]
+        ]
+      },
+      {
+        "title": "Presentes de Yunguo",
+        "fields": [
+          [
+            "Presente de Aniversário da Yunguo",
+            "No aniversário, em 19 de setembro"
+          ],
+          [
+            "Conjunto BFF Colheita Farta",
+            "Conjunto combinando com Yunguo"
+          ],
+          [
+            "Raspadinha de Maçã com Bambu",
+            "A receita dela, compartilhada com você"
+          ]
+        ]
+      },
+      {
+        "title": "Lembranças de Yunguo",
+        "fields": [
+          [
+            "Nv. 1",
+            "Lembrança: InspiraCard: Painel Bambu Verde Safracanção"
+          ],
+          [
+            "Nv. 2",
+            "Lembrança: 100 Dindim"
+          ],
+          [
+            "Nv. 3",
+            "Lembrança: InspiraCard: Piso Bambu Verde Safracanção"
+          ],
+          [
+            "Nv. 4",
+            "Lembrança: 100 Dindim"
+          ],
+          [
+            "Nv. 5",
+            "Lembrança: Ação: Baduanjin"
+          ],
+          [
+            "Nv. 6",
+            "Lembrança: Riachos de Bambu"
+          ]
+        ]
+      },
+      {
+        "title": "Jornada de Yunguo",
+        "fields": [
+          [
+            "18 metas com Yunguo. Completar todas dá",
+            "2.600 Pegadas e 50 Brotos de Luca ."
+          ],
+          [
+            "Primeiro encontro · Um encontro por acaso",
+            "O que fazer: Conheça Yunguo pela primeira vez\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Pequeno gesto",
+            "O que fazer: Enviar presentes para Yunguo\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Toque especial",
+            "O que fazer: Enviar presentes para Yunguo\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Presentes · Feito para você",
+            "O que fazer: Enviar presentes para Yunguo\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pedidos dos vizinhos · Prestatividade",
+            "O que fazer: Conclua 2 pedidos de vizinhos de Yunguo.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Atenção aos detalhes",
+            "O que fazer: Conclua 20 pedidos de vizinhos de Yunguo.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Dedicação total",
+            "O que fazer: Conclua 50 pedidos de vizinhos de Yunguo.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pousos na Astroilha · De mãos dadas",
+            "O que fazer: Pouse na astroilha com Yunguo 3 vezes.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Em sintonia",
+            "O que fazer: Pouse na astroilha com Yunguo 20 vezes.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Unidos como um só",
+            "O que fazer: Pouse na astroilha com Yunguo 50 vezes.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Conversas · Afinidade imediata",
+            "O que fazer: Comece 10 conversas com Yunguo\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Conversas · Sem segredos",
+            "O que fazer: Comece 30 conversas com Yunguo\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Conversas sinceras",
+            "O que fazer: Comece 50 conversas com Yunguo\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Coração a coração",
+            "O que fazer: Comece 100 conversas com Yunguo\nRecompensa: 400 Pegada"
+          ],
+          [
+            "Conversas · Espíritos irmãos",
+            "O que fazer: Comece 150 conversas com Yunguo\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Horto · Glória do Trabalho",
+            "O que fazer: Colha plantações no horto de Yunguo\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Horto · Frutos Abundantes",
+            "O que fazer: Colha plantações no horto de Yunguo\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Horto · Fartura nos Campos",
+            "O que fazer: Colha plantações no horto de Yunguo\nRecompensa: 10 Broto de Luca"
+          ]
+        ]
+      },
+      {
+        "title": "Casa de Yunguo",
+        "fields": [
+          [
+            "Etapa 1 — Quiosque de Capim da Yunguo",
+            "Quintal: 5 × 4\nInterior: 6 × 6"
+          ],
+          [
+            "Etapa 2 — Chalé Colheita de Bambu da Yunguo",
+            "Quintal: 5 × 4\nInterior: 8 × 8\nComo conseguir: Após conhecer o Recanto da Yunguo, encontre ela no dia seguinte para conversar sobre o que ela acha das mudanças na casa.\nMateriais necessários\n• 10 × Resina\n• 15 × Lasca de Madeira\n• 1 × Projeto do Chalé Colheita de Bambu"
+          ],
+          [
+            "A casa dos sonhos dela",
+            "A Yunguo sente falta de ficar debruçada na janela todos os dias, tomando sol, ouvindo os sinos de vento, sentindo o aroma de folhas de bambu trazido pelo vento e esperando ansiosamente por mais um dia de colheita farta!"
+          ],
+          [
+            "Chalé da Primavera",
+            "Nível: Ritmo fácil\nO que ela pede: A primavera é a estação em que tudo começa a brotar. Quero trazer a primavera para dentro de casa e deixar a vida tão cheia de energia quanto uma semente!\nDesbloqueia: A partir da afinidade Nv. 6, depois que a casa dela for melhorada"
+          ],
+          [
+            "Horto do Bambuzal",
+            "Nível: Ritmo difícil\nO que ela pede: Eu queria que a casa tivesse aquele cheirinho de bambu, assim eu consigo testar várias mudinhas com mais calma! “Eu sinto falta do verde do bambuzal, e móveis de fibra natural como bambu ficam bem demais.”\nDesbloqueia: Depois que o Chalé da Primavera for concluído com 3 estrelas"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Yunguo",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• Se o presente é assim...\n• Então presentes podem ser assim!\n• Fruto do melhor presente\n• Plantar é com a gente, colher também é com a gente.\n• Para você, o mais importante de todos\n• Resultado da organização do quarto\n• O tempo é ouro\n• Cada um colhe o que planta\n• Plantando uma semente\n• Uma recordação de aniversário inesquecível\n• Experimente o bolo de aniversário"
+          ]
+        ]
+      },
+      {
+        "title": "A história de Yunguo",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• 1. A Yunca Nem Tão Calada\n• 2. O Fazendeiro e a Semente\n• 3. Minhas Férias de Verão com Eles\n• 4. O Fim da Jornada da Semente\n• Ao pé da Montanha Zhuxi, ao longo dos terraços de arrozais, frascos de bambu e cestas trançadas alinhavam-se pelo caminho. Os aldeões, curvados sobre os campos desde o amanhecer, só agora faziam uma pausa para tomar um merecido gole de chá. Corria uma piada: enquanto as cestas de todos estavam pesadas de colheitas ou ferramentas, a dos Yun? Carregava a netinha de dois anos, Yunca."
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/yunguo/",
+    "origin": "Um Pequeno Planetin, Hexia",
+    "routine": "Sai 7h–8h, volta para casa 22h–23h",
+    "traits": "• Entusiasta caçadora de insetos\n• Especialista em colheita",
+    "friends": "• Medowlyn\n• Nerina\n• Tika",
+    "meet": "No início do tutorial (Miracle Parade).",
+    "lovedGiftsEntries": [
+      {
+        "name": "Arroz Frito com Legumes da Vovó",
+        "id": "recipe.2010062",
+        "image": "https://cdn.miracleparade.com/icons/2010062_GameplayEntity_Cook_waipocaifan_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Raspadinha de Maçã com Bambu",
+        "id": "recipe.2010056",
+        "image": "https://cdn.miracleparade.com/icons/2010056_GameplayEntity_Cook_zhuxiangpingguobinpin_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Maçã",
+        "id": "forage.30161",
+        "image": "https://cdn.miracleparade.com/icons/30161_Item_204FruitRes_pingguo_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Bambu",
+        "id": "forage.30109",
+        "image": "https://cdn.miracleparade.com/icons/30109_Item_201WoodRes_zhuzi_b.webp",
+        "detail": ""
+      }
+    ],
+    "likedGiftsEntries": [
+      {
+        "name": "Decoração rural",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Verde",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Vermelho",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Fertilizante",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Bambu",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Prato Misterioso",
+        "id": "meals:Mysterious Dish",
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "dislikedGiftsEntries": [
+      {
+        "name": "Preto",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Plástico",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.1011",
+    "name": "Dorjelang",
+    "image": "https://cdn.miracleparade.com/icons/Img_Common_Npc_Avatar1011.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/Img_Common_Npc_Avatar1011.png",
+    "description": "Dorjelang é um chapeleiro e um gigante gentil das montanhas, muito mais forte do que imagina. Ele saiu de casa para seguir um amigo, arranjou trabalho no Bazar Galáctico e hoje faz chapéus para seus clientes, cada um pensado para trazer um pouco de sorte. Você pode conhecê-lo no mapa estelar de Hexia.",
+    "birthday": {
+      "day": 2,
+      "month": 5
+    },
+    "pronouns": "he",
+    "galaxy": "Hexia",
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [
+      "recipe.2010059",
+      "furniture.1629"
+    ],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [
+      {
+        "title": "Níveis de afinidade e recompensas de Dorjelang",
+        "fields": [
+          [
+            "Nv. 1",
+            "Tarefa de afinidade: Reencontre o vizinho no Mar Estelar"
+          ],
+          [
+            "Nv. 2",
+            "Tarefa de afinidade: Primeira \"Avaliação de Cabeça\"\nRecompensa: Chapéu da Sorte do Chapeleiro : Você pode comprar uma caixa de presente de Chapéu do Dorjelang por dia."
+          ],
+          [
+            "Nv. 3",
+            "Tarefa de afinidade: A ajuda de um gigante gentil"
+          ],
+          [
+            "Nv. 4",
+            "Tarefa de afinidade: Treinamento impressionante\nRecompensa: Fabricação do chapéu de caranguejo : O chapéu de caranguejo foi adicionado à caixa de chapéus do dia do Dorjelang"
+          ],
+          [
+            "Nv. 5",
+            "Tarefa de afinidade: A cauda de raposa e o cachorro"
+          ],
+          [
+            "Nv. 6",
+            "Tarefa de afinidade: Fabricação de chapéus\nRecompensa: Fabricação de chapéu de cachorrinho : O chapéu de cachorrinho foi adicionado à caixa de chapéus do dia do Dorjelang"
+          ],
+          [
+            "Nv. 7",
+            "Tarefa de afinidade: Atravessando a montanha, se transformando na montanha"
+          ]
+        ]
+      },
+      {
+        "title": "Presentes de Dorjelang",
+        "fields": [
+          [
+            "Quando vocês se conhecem",
+            "—"
+          ],
+          [
+            "Sementes de Rosa Lunar Cor-de-rosa",
+            "Quando vocês se conhecem"
+          ],
+          [
+            "Presente de Aniversário do Dorjelang",
+            "No aniversário, em 2 de maio"
+          ],
+          [
+            "Conjunto BFF Iaquincrível",
+            "Conjunto combinando com Dorjelang"
+          ],
+          [
+            "Remédio Herbal com Cogumelo Cordyceps",
+            "A receita dele, compartilhada com você"
+          ]
+        ]
+      },
+      {
+        "title": "Lembranças de Dorjelang",
+        "fields": [
+          [
+            "Nv. 1",
+            "Lembrança: InspiraCard: Papel de Parede Campo & Nuvens Tashi"
+          ],
+          [
+            "Nv. 2",
+            "Lembrança: 100 Dindim"
+          ],
+          [
+            "Nv. 3",
+            "Lembrança: InspiraCard: Piso Campo & Nuvens Auspicioso"
+          ],
+          [
+            "Nv. 4",
+            "Lembrança: 100 Dindim"
+          ],
+          [
+            "Nv. 5",
+            "Lembrança: Ação: Dança Tashi"
+          ],
+          [
+            "Nv. 6",
+            "Lembrança: Penhasco das Nuvens Carmesim"
+          ]
+        ]
+      },
+      {
+        "title": "Jornada de Dorjelang",
+        "fields": [
+          [
+            "18 metas com Dorjelang. Completar todas dá",
+            "2.600 Pegadas e 50 Brotos de Luca ."
+          ],
+          [
+            "Primeiro encontro · Um encontro por acaso",
+            "O que fazer: Conheça Dorjelang pela primeira vez\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Pequeno gesto",
+            "O que fazer: Enviar presentes para Dorjelang\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Toque especial",
+            "O que fazer: Enviar presentes para Dorjelang\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Presentes · Feito para você",
+            "O que fazer: Enviar presentes para Dorjelang\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pedidos dos vizinhos · Prestatividade",
+            "O que fazer: Conclua 2 pedidos de vizinhos de Dorjelang.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Atenção aos detalhes",
+            "O que fazer: Conclua 20 pedidos de vizinhos de Dorjelang.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Dedicação total",
+            "O que fazer: Conclua 50 pedidos de vizinhos de Dorjelang.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pousos na Astroilha · De mãos dadas",
+            "O que fazer: Pouse na astroilha com Dorjelang 3 vezes.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Em sintonia",
+            "O que fazer: Pouse na astroilha com Dorjelang 20 vezes.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Unidos como um só",
+            "O que fazer: Pouse na astroilha com Dorjelang 50 vezes.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Conversas · Afinidade imediata",
+            "O que fazer: Comece 10 conversas com Dorjelang\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Conversas · Sem segredos",
+            "O que fazer: Comece 30 conversas com Dorjelang\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Conversas sinceras",
+            "O que fazer: Comece 50 conversas com Dorjelang\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Coração a coração",
+            "O que fazer: Comece 100 conversas com Dorjelang\nRecompensa: 400 Pegada"
+          ],
+          [
+            "Conversas · Espíritos irmãos",
+            "O que fazer: Comece 150 conversas com Dorjelang\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Banner de chapéus · Começar do \"zero\"",
+            "O que fazer: Sorteie chapéus com Dorjelang\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Banner de chapéus · Se destacar \"de cabeça\"",
+            "O que fazer: Sorteie chapéus com Dorjelang\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Banner de chapéus · Sorte de \"cabeça\"",
+            "O que fazer: Sorteie chapéus com Dorjelang\nRecompensa: 10 Broto de Luca"
+          ]
+        ]
+      },
+      {
+        "title": "Casa de Dorjelang",
+        "fields": [
+          [
+            "Etapa 1 — Quiosque de Capim do Dorjelang",
+            "Quintal: 5 × 4\nInterior: 6 × 6\nComo conseguir: Alcance o nível de afinidade 3 com Dorjelang."
+          ],
+          [
+            "Etapa 2 — Chalé Sombreiro do Dorjelang",
+            "Quintal: 5 × 4\nInterior: 8 × 8\nComo conseguir: Após conhecer o recanto do Dorjelang, encontre ele no dia seguinte para conversar sobre as impressões das mudanças na casa.\nMateriais necessários\n• 10 × Tronco\n• 10 × Resina\n• 20 × Lasca de Madeira\n• 1 × Projeto do Chalé Sombreiro"
+          ],
+          [
+            "A casa dos sonhos dele",
+            "O lar que Dorjelang imaginava era um pequeno barco sobre um planalto, usando um chapéu de palha, navegando com o vento, seguindo as nuvens à deriva para perseguir o brilho carmesim do pôr do sol."
+          ],
+          [
+            "Chapelaria da Fantasia Serena",
+            "Nível: Ritmo fácil\nO que ele pede: Imaginação dentro do Chapéu, vida dentro de casa, dias tranquilos.\nDesbloqueia: A partir da afinidade Nv. 6, depois que a casa dele for melhorada"
+          ],
+          [
+            "Uma Chapelaria Navegando pelos Planaltos",
+            "Nível: Ritmo difícil\nO que ele pede: Uma casa com chapéu, como um elegante barco no planalto. Se você imaginar os móveis também... Impressionante! “Quero ver nuvens avermelhadas flutuando e sentir o aroma natural da madeira sem sair de casa.”\nDesbloqueia: Depois que a Chapelaria da Fantasia Serena for concluída com 3 estrelas"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Dorjelang",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• É um presente cabeça dura\n• Um presente com alguma pista\n• O melhor presente de todos\n• Uma carta impressionante\n• O mais importante\n• Uma descoberta acidental\n• O convite do chapéu\n• Atravessando mil montanhas e rios\n• Um encontro predestinado\n• Um certo sentimento\n• Uma comemoração de aniversário impressionante\n• Bolo de aniversário da boa sorte"
+          ]
+        ]
+      },
+      {
+        "title": "A história de Dorjelang",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• 1. Jornada de Coleta de Sonhos nas Montanhas\n• 2. O Mundo Fora do Chapéu\n• 3. Dente-de-leão na Montanha Nevada\n• 4. Atravessando a Montanha, Longe de Casa\n• Este é o quinto ano em que Dorjelang aprende a fazer chapéus. Ele está na janela, observando atentamente duas flores decorativas em suas mãos, decidindo qual delas combina melhor com o chapéu de boas-vindas à primavera. No pátio, de repente, a sêniora grita alarmada: \"Venham me ajudar!\" e os materiais que estavam secando são espalhados pelo vento. Em meio ao estrondo retumbante de um terremoto, uma figura enorme salta e cobre o céu, bloqueando o sol. É Dorjelang, correndo de um lado para o outro, recolhendo os materiais em seus braços com toda a velocidade."
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/dorjelang/",
+    "origin": "Planetin das Nuvens Rosadas, Hexia",
+    "routine": "Sai 7h–8h, volta para casa 22h–23h",
+    "traits": "• Especialista em cortar árvore\n• Entusiasta de pesca\n• Captura de insetos\n• Mestre da exploração a praia",
+    "friends": "• Heyu\n• Isaki",
+    "meet": "Você pode conhecê-lo no mapa estelar de Hexia.",
+    "lovedGiftsEntries": [
+      {
+        "name": "Remédio Herbal com Cogumelo Cordyceps",
+        "id": "recipe.2010059",
+        "image": "https://cdn.miracleparade.com/icons/2010059_GameplayEntity_Cook_dongchongxiacaobao_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Baú de Chapelaria Campo & Nuvens",
+        "id": "furniture.1629",
+        "image": "https://cdn.miracleparade.com/icons/1629_Furn_106xiangzi_muliuyunzhimaoxiang_b.webp",
+        "detail": ""
+      }
+    ],
+    "likedGiftsEntries": [
+      {
+        "name": "Vermelho",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Laranja",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Romântico",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Fibra Natural",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Churrasco",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Chapéus",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "dislikedGiftsEntries": [
+      {
+        "name": "Besouro",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Metal",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.1013",
+    "name": "Msafiri",
+    "image": "https://cdn.miracleparade.com/icons/Img_Common_Npc_Avatar1013.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/Img_Common_Npc_Avatar1013.png",
+    "description": "Msafiri é um guia de aventuras que saiu de casa às vésperas da vida adulta com o sonho de medir cada planeta e astroilha do Mar Estelar. Ele cresceu caçando e cuidando do irmão mais novo, e disso ficaram os olhos atentos e os reflexos rápidos. Você pode conhecê-lo no mapa estelar de Taffeh.",
+    "birthday": {
+      "day": 8,
+      "month": 8
+    },
+    "pronouns": "he",
+    "galaxy": "Taffeh",
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [
+      "furniture.1584",
+      "furniture.1528",
+      "furniture.1666",
+      "forage.1160371",
+      "furniture.2121"
+    ],
+    "likedGifts": [],
+    "dislikedGifts": [
+      "recipe.2010033"
+    ],
+    "supplement": [
+      {
+        "title": "Níveis de afinidade e recompensas de Msafiri",
+        "fields": [
+          [
+            "Nv. 1",
+            "Tarefa de afinidade: Reencontre o vizinho no Mar Estelar"
+          ],
+          [
+            "Nv. 2",
+            "Tarefa de afinidade: Tesouro? Tesouro!"
+          ],
+          [
+            "Nv. 3",
+            "Tarefa de afinidade: O incidente do pacote misterioso"
+          ],
+          [
+            "Nv. 4",
+            "Tarefa de afinidade: Kaijin da praia"
+          ],
+          [
+            "Nv. 5",
+            "Tarefa de afinidade: Planeje antes de explorar\nRecompensa: Expedição cooperativa especial : Coopere com o Msafiri em expedições"
+          ],
+          [
+            "Nv. 6",
+            "Tarefa de afinidade: Segurança em primeiro lugar! Junte-se à patrulha noturna"
+          ],
+          [
+            "Nv. 7",
+            "Tarefa de afinidade: O verdadeiro tesouro"
+          ]
+        ]
+      },
+      {
+        "title": "Presentes de Msafiri",
+        "fields": [
+          [
+            "Zínia Branca",
+            "Quando vocês se conhecem"
+          ],
+          [
+            "Presente de Aniversário do Msafiri",
+            "No aniversário, em 8 de agosto"
+          ],
+          [
+            "Conjunto BFF Viajante do Deserto",
+            "Conjunto combinando com Msafiri"
+          ],
+          [
+            "Peixe Assado na Fogueira",
+            "A receita dele, compartilhada com você"
+          ]
+        ]
+      },
+      {
+        "title": "Jornada de Msafiri",
+        "fields": [
+          [
+            "18 metas com Msafiri. Completar todas dá",
+            "2.600 Pegadas e 50 Brotos de Luca ."
+          ],
+          [
+            "Primeiro encontro · Um encontro por acaso",
+            "O que fazer: Conheça Msafiri pela primeira vez\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Pequeno gesto",
+            "O que fazer: Enviar presentes para Msafiri\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Toque especial",
+            "O que fazer: Enviar presentes para Msafiri\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Presentes · Feito para você",
+            "O que fazer: Enviar presentes para Msafiri\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pedidos dos vizinhos · Prestatividade",
+            "O que fazer: Conclua 2 pedidos de vizinhos de Msafiri.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Atenção aos detalhes",
+            "O que fazer: Conclua 20 pedidos de vizinhos de Msafiri.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Dedicação total",
+            "O que fazer: Conclua 50 pedidos de vizinhos de Msafiri.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pousos na Astroilha · De mãos dadas",
+            "O que fazer: Pouse na astroilha com Msafiri 3 vezes.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Em sintonia",
+            "O que fazer: Pouse na astroilha com Msafiri 20 vezes.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Unidos como um só",
+            "O que fazer: Pouse na astroilha com Msafiri 50 vezes.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Conversas · Afinidade imediata",
+            "O que fazer: Comece 10 conversas com Msafiri\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Conversas · Sem segredos",
+            "O que fazer: Comece 30 conversas com Msafiri\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Conversas sinceras",
+            "O que fazer: Comece 50 conversas com Msafiri\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Coração a coração",
+            "O que fazer: Comece 100 conversas com Msafiri\nRecompensa: 400 Pegada"
+          ],
+          [
+            "Conversas · Espíritos irmãos",
+            "O que fazer: Comece 150 conversas com Msafiri\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "\"Viagem de Exploração\" · Mochileiro",
+            "O que fazer: Complete 3 expedições com Msafiri\nRecompensa: 100 Pegada"
+          ],
+          [
+            "\"Viagem de Exploração\" · Aventureiro",
+            "O que fazer: Complete 20 expedições com Msafiri\nRecompensa: 300 Pegada"
+          ],
+          [
+            "\"Viagem de Exploração\" · Explorante",
+            "O que fazer: Complete 50 expedições com Msafiri\nRecompensa: 10 Broto de Luca"
+          ]
+        ]
+      },
+      {
+        "title": "Casa de Msafiri",
+        "fields": [
+          [
+            "Etapa 1 — Quiosque de Capim do Msafiri",
+            "Quintal: 5 × 4\nInterior: 6 × 6\nComo conseguir: Alcance o nível de afinidade 3 com Msafiri."
+          ],
+          [
+            "Etapa 2 — Chalé Savana Dourada do Msafiri",
+            "Quintal: 5 × 4\nInterior: 8 × 8\nComo conseguir: Após conhecer o recanto do Msafiri, no dia seguinte, encontre ele e converse sobre as impressões dele com as mudanças na casa.\nMateriais necessários\n• 10 × Resina\n• 10 × Minério de Ferro\n• 8 × Madeira de Baobá\n• 1 × Projeto do Chalé Savana Dourada"
+          ],
+          [
+            "A casa dos sonhos dele",
+            "Ele brilha com as cores mais alegres e reconfortantes nas memórias do Msafiri. É o pôr do sol mais bonito das planícies, um lugar ao qual sempre se podia voltar, um farol, e também uma âncora."
+          ],
+          [
+            "Refúgio do Explorador",
+            "Nível: Ritmo fácil\nO que ele pede: Depois de uma expedição, eu quero poder descansar em paz no meu quarto!\nDesbloqueia: A partir da afinidade Nv. 6, depois que a casa dele for melhorada"
+          ],
+          [
+            "O Pôr do Sol da Terra Natal",
+            "Nível: Ritmo difícil\nO que ele pede: Quero trazer o pôr do sol mais lindo de todo o Mar Estelar para o território e compartilhar com os meus amigos. “As pilhas de livros e materiais precisam de móveis de madeira para organização, combinados com um misterioso roxo... Uau!”\nDesbloqueia: Depois que o Refúgio do Explorador for concluído com 3 estrelas"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Msafiri",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• Um presente que eu e a minha orelha escolhemos juntos\n• Um presente nem tão perfeito\n• Um presente perfeito como uma bola\n• Deixo de comer para te mandar uma carta\n• Relatório! Descobertas da expedição\n• Feliz aniversário, Bahatisa!\n• Enviado com boa sorte\n• Bons hábitos\n• Mais perfeito que uma bola perfeita\n• Tesouro mais importante\n• Uma comemoração de aniversário da boa sorte\n• Uma nova expedição nos espera"
+          ]
+        ]
+      },
+      {
+        "title": "A história de Msafiri",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• 1. O \"Irmãozinho\"\n• 2. Kula bata!\n• 3. Presente Especial de Maioridade\n• 4. Há Muito, Muito Tempo Atrás\n• Sob a suave luz do luar, a savana estava envolta em uma pálida névoa prateada. Um grupo de pequenas figuras se amontoava, suas vozes se elevando em uma conversa animada. \"É minha vez! O que vamos fazer hoje à noite?\" \"Ei, isso não tá certo! Hoje é minha vez! Eu vou pescar!\" \"Mas você também fica com os próximos dois dias. Isso é totalmente injusto!\" \"Bom, culpa de quem? Você nem estava aqui quando era sua vez... Além disso, preciso praticar minha caça.\" \"Me deixa! Hoje tem plantas rolantes, e eu vou atrás da maior!\" \"Ei, ei, já chega! Mesma regra de sempre: vamos tirar na sorte!\""
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/msafiri/",
+    "origin": "Planeta do Msafiri, Taffeh",
+    "routine": "Sai 7h–8h, volta para casa 22h–23h",
+    "traits": "• Entusiasta da mineração\n• Especialista em cortar árvore\n• Mestre da pesca\n• Entusiasta caçadora de insetos",
+    "friends": "• Harpena\n• Isaki",
+    "meet": "Você pode conhecê-lo no mapa estelar de Taffeh.",
+    "lovedGiftsEntries": [
+      {
+        "name": "Fardos de Feno Colheitão",
+        "id": "furniture.1584",
+        "image": "https://cdn.miracleparade.com/icons/1584_Furn_603yuanlin_shisuimaicaoduo_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Cacto Balão Amarelo em Vaso",
+        "id": "furniture.1528",
+        "image": "https://cdn.miracleparade.com/icons/1528_Furn_301xiaobaijian_huanghuaxianrenqiupenzaizu_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Bichinho de Pelúcia de Gato Tigrado Feito à Mão",
+        "id": "furniture.1666",
+        "image": "https://cdn.miracleparade.com/icons/1666_Furn_302dabaijian_shouzuohubanmaowanou_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Tênis Solara",
+        "id": "forage.1160371",
+        "image": "https://cdn.miracleparade.com/icons/60371_P_shoes_1203jiaoyangcehngyundongxie_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Bola de Feno Savana Dourada",
+        "id": "furniture.2121",
+        "image": "https://cdn.miracleparade.com/icons/2121_Furn_302dabaijian_luoriyuanfengguncao_b.webp",
+        "detail": ""
+      }
+    ],
+    "likedGiftsEntries": [
+      {
+        "name": "Churrasco",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Marrom",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Fibra Natural",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "dislikedGiftsEntries": [
+      {
+        "name": "Salada Tropical",
+        "id": "recipe.2010033",
+        "image": "https://cdn.miracleparade.com/icons/2010033_GameplayEntity_Cook_guoshushala_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Banheira",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Bebida",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.1015",
+    "name": "Nerina",
+    "image": "https://cdn.miracleparade.com/icons/Img_Common_Npc_Avatar1015.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/Img_Common_Npc_Avatar1015.png",
+    "description": "Nerina é uma musicista de fala mansa que toca lira e canta à beira-mar, onde as criaturas marinhas se juntam para ouvir. Ela fala devagar e é reservada, mas fica feliz em tocar para qualquer pessoa que goste de música.",
+    "birthday": {
+      "day": 8,
+      "month": 6
+    },
+    "pronouns": "she",
+    "galaxy": null,
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [
+      {
+        "title": "Níveis de afinidade e recompensas de Nerina",
+        "fields": [
+          [
+            "Nv. 1",
+            "Tarefa de afinidade: Reencontre o vizinho no Mar Estelar"
+          ],
+          [
+            "Nv. 2",
+            "Tarefa de afinidade: A melodia da Árvore Luca"
+          ],
+          [
+            "Nv. 3",
+            "Tarefa de afinidade: A primeira melodia de aconchego"
+          ],
+          [
+            "Nv. 4",
+            "Tarefa de afinidade: Melodia seca e confusa\nRecompensa: Recital à Beira-mar : Você pode ouvir o canto da Nerina, obrigando a vida marinha a se reunir ao redor"
+          ],
+          [
+            "Nv. 5",
+            "Tarefa de afinidade: Uma melodia estranha"
+          ],
+          [
+            "Nv. 6",
+            "Tarefa de afinidade: Ecos de uma melodia antiga"
+          ],
+          [
+            "Nv. 7",
+            "Tarefa de afinidade: O rio do tempo e o vórtice da memória"
+          ]
+        ]
+      },
+      {
+        "title": "Presentes de Nerina",
+        "fields": [
+          [
+            "Presente de Aniversário da Nerina",
+            "No aniversário, em 8 de junho"
+          ]
+        ]
+      },
+      {
+        "title": "Jornada de Nerina",
+        "fields": [
+          [
+            "18 metas com Nerina. Completar todas dá",
+            "2.600 Pegadas e 50 Brotos de Luca ."
+          ],
+          [
+            "Primeiro encontro · Um encontro por acaso",
+            "O que fazer: Conheça Nerina pela primeira vez\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Pequeno gesto",
+            "O que fazer: Enviar presentes para Nerina\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Toque especial",
+            "O que fazer: Enviar presentes para Nerina\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Presentes · Feito para você",
+            "O que fazer: Enviar presentes para Nerina\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pedidos dos vizinhos · Prestatividade",
+            "O que fazer: Conclua 2 pedidos de vizinhos de Nerina.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Atenção aos detalhes",
+            "O que fazer: Conclua 20 pedidos de vizinhos de Nerina.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Dedicação total",
+            "O que fazer: Conclua 50 pedidos de vizinhos de Nerina.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pousos na Astroilha · De mãos dadas",
+            "O que fazer: Pouse na astroilha com Nerina 3 vezes.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Em sintonia",
+            "O que fazer: Pouse na astroilha com Nerina 20 vezes.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Unidos como um só",
+            "O que fazer: Pouse na astroilha com Nerina 50 vezes.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Conversas · Afinidade imediata",
+            "O que fazer: Comece 10 conversas com Nerina\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Conversas · Sem segredos",
+            "O que fazer: Comece 30 conversas com Nerina\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Conversas sinceras",
+            "O que fazer: Comece 50 conversas com Nerina\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Coração a coração",
+            "O que fazer: Comece 100 conversas com Nerina\nRecompensa: 400 Pegada"
+          ],
+          [
+            "Conversas · Espíritos irmãos",
+            "O que fazer: Comece 150 conversas com Nerina\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Recitais à beira-mar · Fã de Recitais",
+            "O que fazer: Peça a Nerina para fazer 3 recitais à beira-mar\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Recitais à beira-mar · Superfã de Recitais",
+            "O que fazer: Peça a Nerina para fazer 20 recitais à beira-mar\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Recitais à beira-mar · Especialista em Recitais",
+            "O que fazer: Peça a Nerina para fazer 50 recitais à beira-mar\nRecompensa: 10 Broto de Luca"
+          ]
+        ]
+      },
+      {
+        "title": "Casa de Nerina",
+        "fields": [
+          [
+            "Etapa 1 — Quiosque de Capim da Nerina",
+            "Quintal: 5 × 4\nInterior: 6 × 6\nComo conseguir: Alcance o nível de afinidade 3 com Nerina."
+          ],
+          [
+            "Etapa 2 — Chalé da Melodia Marinha da Nerina",
+            "Quintal: 5 × 4\nInterior: 8 × 8\nComo conseguir: Após conhecer o recanto da Nerina, encontre a ela no dia seguinte e converse sobre as impressões dela quanto às mudanças na casa.\nMateriais necessários\n• 10 × Resina\n• 30 × Concha Quebrada\n• 30 × Galho de Coral\n• 1 × Projeto do Chalé dos Murmúrios da Melodia Marinha"
+          ],
+          [
+            "A casa dos sonhos dela",
+            "Uma casa com uma melodia tranquilizante e flores azul-violeta adornando sua fachada. É o clima litorâneo de verão que a Nerina conhece tão bem."
+          ],
+          [
+            "Um Lar com uma Melodia Flutuante",
+            "Nível: Ritmo difícil\nO que ela pede: Só quero... um ambiente úmido para compor minhas músicas com tranquilidade.\nDesbloqueia: A partir da afinidade Nv. 6, depois que a casa dela for melhorada"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Nerina",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• Um presentes trazidos pelas correntes oceânicas\n• Um presente escolhido com cuidado\n• Um presente do fundo do mar\n• Carta da Nerina\n• Uma melodia abençoada, pra você!\n• Item precioso\n• Uma comemoração de aniversário melodiosa\n• Comporemos novas melodias"
+          ]
+        ]
+      },
+      {
+        "title": "A história de Nerina",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• 1. Estrelas na Temperatura Ideal\n• 2. Primeira Vez em Terra Firme\n• 3. Melodia e Caranguejo-Ermitão ao Vento\n• 4. O Tempo Voa Como uma Melodia\n• O suave som de bolhas d'água se abrindo chegou aos seus ouvidos, e a Nerina soube que não estava sozinha naquele bosque de Coral."
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/nerina/",
+    "origin": "",
+    "routine": "",
+    "traits": "• Mineração\n• Entusiasta de pesca\n• Entusiasta caçadora de insetos\n• Entusiasta da colheita",
+    "friends": "Yunguo",
+    "meet": "",
+    "lovedGiftsEntries": [],
+    "likedGiftsEntries": [],
+    "dislikedGiftsEntries": [],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.1017",
+    "name": "Harpena",
+    "image": "https://cdn.miracleparade.com/icons/Img_Common_Npc_Avatar1017.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/Img_Common_Npc_Avatar1017.png",
+    "description": "Harpena é uma patrulheira do Mar Estelar que mantém o trânsito fluindo e as rotas seguras. Sua visão é afiada o bastante para perceber problemas a grande distância, embora seu senso de direção seja famoso por ser péssimo. Ela é rígida em serviço e mais doce do que deixa transparecer. Você pode conhecê-la no mapa estelar de Taffeh.",
+    "birthday": {
+      "day": 7,
+      "month": 12
+    },
+    "pronouns": "she",
+    "galaxy": "Taffeh",
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [
+      "furniture.2129",
+      "recipe.2010068",
+      "furniture.2128",
+      "furniture.1829"
+    ],
+    "likedGifts": [],
+    "dislikedGifts": [
+      "furniture.1162"
+    ],
+    "supplement": [
+      {
+        "title": "Níveis de afinidade e recompensas de Harpena",
+        "fields": [
+          [
+            "Nv. 1",
+            "Tarefa de afinidade: Reencontre o vizinho no Mar Estelar"
+          ],
+          [
+            "Nv. 2",
+            "Tarefa de afinidade: Carregue energia, salve o dia"
+          ],
+          [
+            "Nv. 3",
+            "Tarefa de afinidade: Paisagens pelo caminho"
+          ],
+          [
+            "Nv. 4",
+            "Tarefa de afinidade: O \"farol\" perdido"
+          ],
+          [
+            "Nv. 5",
+            "Tarefa de afinidade: Jogo de esconde-esconde"
+          ],
+          [
+            "Nv. 6",
+            "Tarefa de afinidade: Atendimento com sorriso\nRecompensa: Quiz de Trânsito do Mar Estelar : Você pode fazer um quiz divertido sobre trânsito com a Harpena."
+          ],
+          [
+            "Nv. 7",
+            "Tarefa de afinidade: Corrida contra o tempo"
+          ]
+        ]
+      },
+      {
+        "title": "Presentes de Harpena",
+        "fields": [
+          [
+            "Zínia Laranja",
+            "Quando vocês se conhecem"
+          ],
+          [
+            "Presente de Aniversário da Harpena",
+            "No aniversário, em 7 de dezembro"
+          ],
+          [
+            "Conjunto BFF da Patrulha de Rota",
+            "Conjunto combinando com Harpena"
+          ],
+          [
+            "Ensopado de Carapulcra",
+            "A receita dela, compartilhada com você"
+          ]
+        ]
+      },
+      {
+        "title": "Lembranças de Harpena",
+        "fields": [
+          [
+            "Nv. 1",
+            "Lembrança: InspiraCard: Papel de Parede Fofolar"
+          ],
+          [
+            "Nv. 2",
+            "Lembrança: 100 Dindim"
+          ],
+          [
+            "Nv. 3",
+            "Lembrança: InspiraCard: Piso de Pelúcia Fofolar"
+          ],
+          [
+            "Nv. 4",
+            "Lembrança: 100 Dindim"
+          ],
+          [
+            "Nv. 5",
+            "Lembrança: Ação: Pentear o Cabelo"
+          ],
+          [
+            "Nv. 6",
+            "Lembrança: Nuvem Sonolenta"
+          ]
+        ]
+      },
+      {
+        "title": "Jornada de Harpena",
+        "fields": [
+          [
+            "18 metas com Harpena. Completar todas dá",
+            "2.600 Pegadas e 50 Brotos de Luca ."
+          ],
+          [
+            "Primeiro encontro · Um encontro por acaso",
+            "O que fazer: Conheça Harpena pela primeira vez\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Pequeno gesto",
+            "O que fazer: Enviar presentes para Harpena\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Toque especial",
+            "O que fazer: Enviar presentes para Harpena\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Presentes · Feito para você",
+            "O que fazer: Enviar presentes para Harpena\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pedidos dos vizinhos · Prestatividade",
+            "O que fazer: Conclua 2 pedidos de vizinhos de Harpena.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Atenção aos detalhes",
+            "O que fazer: Conclua 20 pedidos de vizinhos de Harpena.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Dedicação total",
+            "O que fazer: Conclua 50 pedidos de vizinhos de Harpena.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pousos na Astroilha · De mãos dadas",
+            "O que fazer: Pouse na astroilha com Harpena 3 vezes.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Em sintonia",
+            "O que fazer: Pouse na astroilha com Harpena 20 vezes.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Unidos como um só",
+            "O que fazer: Pouse na astroilha com Harpena 50 vezes.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Conversas · Afinidade imediata",
+            "O que fazer: Comece 10 conversas com Harpena\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Conversas · Sem segredos",
+            "O que fazer: Comece 30 conversas com Harpena\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Conversas sinceras",
+            "O que fazer: Comece 50 conversas com Harpena\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Coração a coração",
+            "O que fazer: Comece 100 conversas com Harpena\nRecompensa: 400 Pegada"
+          ],
+          [
+            "Conversas · Espíritos irmãos",
+            "O que fazer: Comece 150 conversas com Harpena\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Quizzes de trânsito · Motorista Aprendiz",
+            "O que fazer: Responda ao quiz de Harpena 3 vezes\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Quizzes de trânsito · Motorista Experiente",
+            "O que fazer: Responda ao quiz de Harpena 20 vezes\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Quizzes de trânsito · Motorista Estrela",
+            "O que fazer: Responda ao quiz de Harpena 50 vezes\nRecompensa: 10 Broto de Luca"
+          ]
+        ]
+      },
+      {
+        "title": "Casa de Harpena",
+        "fields": [
+          [
+            "Etapa 1 — Quiosque de Capim da Harpena",
+            "Quintal: 5 × 4\nInterior: 6 × 6\nComo conseguir: Alcance o nível de afinidade 3 com Harpena."
+          ],
+          [
+            "Etapa 2 — Chalé da Baía Estelar da Harpena",
+            "Quintal: 5 × 4\nInterior: 8 × 8\nComo conseguir: Depois de conhecer o recanto da Harpena, encontre ela no dia seguinte para conversar sobre as impressões das mudanças na casa.\nMateriais necessários\n• 15 × Madeira de Dracaena\n• 10 × Resina\n• 10 × Fibra de Cacto\n• 1 × Projeto do Chalé do Porto Estelar"
+          ],
+          [
+            "A casa dos sonhos dela",
+            "Aqui é o porto onde a Harpena pode descansar tranquila. As cores vibrantes, os detalhes coloridos e o projeto de alta identificação permitem que ela reconheça o caminho de casa de imediato."
+          ],
+          [
+            "Sala de Mapas Náuticos",
+            "Nível: Ritmo fácil\nO que ela pede: Minhas cartas náuticas estão todas guardadas num armário. Se eu tivesse uma sala de exposição para pendurá-las, seria mais fácil se familiarizar com as rotas.\nDesbloqueia: A partir da afinidade Nv. 6, depois que a casa dela for melhorada"
+          ],
+          [
+            "Santuário da Luz Guia",
+            "Nível: Ritmo difícil\nO que ela pede: O espaço da casa precisa urgentemente de organização. Não dá pra ficar se perdendo dentro de casa, certo?\nDesbloqueia: Depois que a Sala de Mapas Náuticos for concluída com 3 estrelas"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Harpena",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• Um presente meu de retribuição\n• Um presente de retribuição que é quase o que você queria\n• Achei o que você queria\n• Carta da Harpena\n• Feliz aniversário, com os meus cumprimentos!\n• Achado especial durante a organização\n• Novas paisagens\n• De mãos dadas\n• Me acostumei com você\n• Com calma na longa jornada\n• Uma recordação de aniversário inesquecível\n• Avante, a nova rota da vida"
+          ]
+        ]
+      },
+      {
+        "title": "A história de Harpena",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• 1. Autoridade do Mar Estelar\n• 2. Em Nome da \"Tirana\"\n• 3. Ordem e Compaixão\n• 4. A Sussurradora das Estrelas\n• Todos no Mar Estelar a chamavam de \"Tirana\". Harpena adorava esse apelido. Sua moto de patrulha era como uma agulha, costurando pelas rotas do Mar Estelar e entrelaçando os veículos indisciplinados de volta à rede de tráfego chamada ordem."
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/harpeno/",
+    "origin": "Planeta da Harpena, Taffeh",
+    "routine": "",
+    "traits": "• Pesca\n• Mestra caçadora de insetos\n• Entusiasta de exploração de praia\n• Entusiasta da colheita",
+    "friends": "Msafiri",
+    "meet": "Você pode conhecê-la no mapa estelar de Taffeh.",
+    "lovedGiftsEntries": [
+      {
+        "name": "Luminária de Ambientação Luz do Cais",
+        "id": "furniture.2129",
+        "image": "https://cdn.miracleparade.com/icons/2129_Furn_1302zhaoming_boguangqihangdeng_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Ensopado de Carapulcra",
+        "id": "recipe.2010068",
+        "image": "https://cdn.miracleparade.com/icons/2010068_GameplayEntity_Cook_kalahongzhidunrou_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Estante com Carregamento Luz do Cais",
+        "id": "furniture.2128",
+        "image": "https://cdn.miracleparade.com/icons/2128_Furn_1103shouna_boguangchongnengshugui_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Carregador de Carro Elétrico",
+        "id": "furniture.1829",
+        "image": "https://cdn.miracleparade.com/icons/1829_Furn_604shizheng_chongdianzhuang_b.webp",
+        "detail": ""
+      }
+    ],
+    "likedGiftsEntries": [
+      {
+        "name": "Colorido",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Ensopados",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Madeira",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Óculos",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "dislikedGiftsEntries": [
+      {
+        "name": "Laptop",
+        "id": "furniture.1162",
+        "image": "https://cdn.miracleparade.com/icons/1162_Furn_202dianqi_bijibendiannao_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Vidro",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.1018",
+    "name": "Tika",
+    "image": "https://cdn.miracleparade.com/icons/Img_Common_Npc_Avatar1018.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/Img_Common_Npc_Avatar1018.png",
+    "description": "Tika é uma estudante de agronomia e a criança mais brilhante do pomar onde nasceu, decidida a se tornar fruticultora. Ela carrega a própria pazinha e o próprio ancinho e quer cultivar uma árvore como ninguém nunca viu. Você pode conhecê-la no mapa estelar de Taffeh.",
+    "birthday": {
+      "day": 16,
+      "month": 8
+    },
+    "pronouns": "she",
+    "galaxy": "Taffeh",
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [
+      "forage.30265",
+      "forage.1160575",
+      "recipe.2010323",
+      "furniture.2244"
+    ],
+    "likedGifts": [],
+    "dislikedGifts": [
+      "forage.50000"
+    ],
+    "supplement": [
+      {
+        "title": "Níveis de afinidade e recompensas de Tika",
+        "fields": [
+          [
+            "Nv. 1",
+            "Tarefa de afinidade: Reencontre o vizinho no Mar Estelar"
+          ],
+          [
+            "Nv. 2",
+            "Tarefa de afinidade: Procurando a tesoura desaparecida!"
+          ],
+          [
+            "Nv. 3",
+            "Tarefa de afinidade: \"Ferramentas úteis da Tika\""
+          ],
+          [
+            "Nv. 4",
+            "Tarefa de afinidade: \"O olhar misterioso que não era da Tika\"\nRecompensa: Aula prática de capinagem : Tika pode ajudar a limpar a grama silvestre do planeta"
+          ],
+          [
+            "Nv. 5",
+            "Tarefa de afinidade: \"O segredo da Tika\""
+          ],
+          [
+            "Nv. 6",
+            "Tarefa de afinidade: Tika madura"
+          ],
+          [
+            "Nv. 7",
+            "Tarefa de afinidade: \"Palta Tika\""
+          ]
+        ]
+      },
+      {
+        "title": "Presentes de Tika",
+        "fields": [
+          [
+            "Quando vocês se conhecem",
+            "—"
+          ],
+          [
+            "Presente de Aniversário da Tika",
+            "No aniversário, em 16 de agosto"
+          ],
+          [
+            "Conjunto BFF Sofisticado",
+            "Conjunto combinando com Tika"
+          ],
+          [
+            "Donut de Cem Frutas",
+            "A receita dela, compartilhada com você"
+          ]
+        ]
+      },
+      {
+        "title": "Jornada de Tika",
+        "fields": [
+          [
+            "18 metas com Tika. Completar todas dá",
+            "2.600 Pegadas e 50 Brotos de Luca ."
+          ],
+          [
+            "Primeiro encontro · Um encontro por acaso",
+            "O que fazer: Conheça Tika pela primeira vez\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Pequeno gesto",
+            "O que fazer: Enviar presentes para Tika\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Toque especial",
+            "O que fazer: Enviar presentes para Tika\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Presentes · Feito para você",
+            "O que fazer: Enviar presentes para Tika\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pedidos dos vizinhos · Prestatividade",
+            "O que fazer: Conclua 2 pedidos de vizinhos de Tika.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Atenção aos detalhes",
+            "O que fazer: Conclua 20 pedidos de vizinhos de Tika.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Dedicação total",
+            "O que fazer: Conclua 50 pedidos de vizinhos de Tika.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pousos na Astroilha · De mãos dadas",
+            "O que fazer: Pouse na astroilha com Tika 3 vezes.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Em sintonia",
+            "O que fazer: Pouse na astroilha com Tika 20 vezes.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Unidos como um só",
+            "O que fazer: Pouse na astroilha com Tika 50 vezes.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Conversas · Afinidade imediata",
+            "O que fazer: Comece 10 conversas com Tika\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Conversas · Sem segredos",
+            "O que fazer: Comece 30 conversas com Tika\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Conversas sinceras",
+            "O que fazer: Comece 50 conversas com Tika\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Coração a coração",
+            "O que fazer: Comece 100 conversas com Tika\nRecompensa: 400 Pegada"
+          ],
+          [
+            "Conversas · Espíritos irmãos",
+            "O que fazer: Comece 150 conversas com Tika\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Grama Silvestre · Novato em Capina",
+            "O que fazer: Colete um total de 50 unidades de grama silvestre da caixa de capina de Tika\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Grama Silvestre · Craque da Capina",
+            "O que fazer: Colete um total de 150 unidades de grama silvestre da caixa de capina de Tika\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Grama Silvestre · Especialista em Capina",
+            "O que fazer: Colete um total de 300 unidades de grama silvestre da caixa de capina de Tika\nRecompensa: 10 Broto de Luca"
+          ]
+        ]
+      },
+      {
+        "title": "Casa de Tika",
+        "fields": [
+          [
+            "Etapa 1 — Quiosque de Capim da Tika",
+            "Quintal: 5 × 4\nInterior: 6 × 6\nComo conseguir: Alcance o nível de afinidade 3 com Tika."
+          ],
+          [
+            "Etapa 2 — Chalé dos Brotos do Pomar da Tika",
+            "Quintal: 5 × 4\nInterior: 8 × 8\nComo conseguir: Após conhecer o recanto da Tika, converse com ela no dia seguinte para descobrir o que ela acha de uma reforma.\nMateriais necessários\n• 10 × Madeira de Dracaena\n• 15 × Madeira Flamejante\n• 10 × Resina\n• 1 × Projeto do Chalé dos Brotos do Pomar"
+          ],
+          [
+            "A casa dos sonhos dela",
+            "Esse chalé tem o verde maduro favorito da Tika, como uma palta gigante. Suas ideias criativas brotam livremente aqui, como as plantinhas ao lado da casa."
+          ],
+          [
+            "Equilíbrio entre escola e pomar",
+            "Nível: Ritmo fácil\nO que ela pede: Escola... Não dá pra ficar só estudando, tem que brincar também... pra ir melhor na escola. Aham!\nDesbloqueia: A partir da afinidade Nv. 6, depois que a casa dela for melhorada"
+          ],
+          [
+            "Vida Adulta no Pomar",
+            "Nível: Ritmo difícil\nO que ela pede: Um adulto de verdade devia morar em um pomar, hm hm. “Uma casa fofinha... com um azul como o céu. Móveis feitos de tecido, macios, como se estivesse nas nuvens.”\nDesbloqueia: Depois que o Equilíbrio entre escola e pomar for concluído com 3 estrelas"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Tika",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• Um presente que combina com você\n• Um presente adequado para você\n• Um presente perfeito para você\n• Enviando minhas bênçãos adultas\n• Coisa incrível\n• Por quê?\n• Emergência extrema!\n• Relatório sobre o estado atual das mudas de palta\n• Relatório de situação das mudas de palta · II\n• Tempos felizes\n• Muitos e muitos dias felizes\n• Amizade que floresce!\n• Uma recordação de aniversário adulta"
+          ]
+        ]
+      },
+      {
+        "title": "A história de Tika",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• 1. Os Problemas da Tika\n• 2. A Descoberta da Tika\n• 3. A Resposta da Tika\n• 4. A Partida da Tika\n• Diário de Comunicação do Jardim Pomares - Tika - Turma Sementinha ■■/■■/■■■■ Resumo do dia: A Tika foi muito bem hoje. Ela não chorou durante a aula e ainda confortou as outras crianças. Ela merece muitos elogios por isso. Porém, teve alguns problemas na hora do almoço e se recusou a comer a torta de batata com colher. Ela até tentou pegar uma faca e um garfo quando a professora não estava olhando, o que é algo muito perigoso. Esperamos que você a encoraje a usar utensílios mais seguros em casa e fique de olho na segurança dela no dia a dia."
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/tika/",
+    "origin": "O Planeta da Tika, Taffeh",
+    "routine": "",
+    "traits": "• Entusiasta de pesca\n• Entusiasta caçadora de insetos\n• Mestre da exploração a praia\n• Especialista em colheita",
+    "friends": "Yunguo",
+    "meet": "Você pode conhecê-la no mapa estelar de Taffeh.",
+    "lovedGiftsEntries": [
+      {
+        "name": "Abacate",
+        "id": "forage.30265",
+        "image": "https://cdn.miracleparade.com/icons/30265_Item_204FruitRes_niuyouguo_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Óculos de Sol de Gato Preto Moderno",
+        "id": "forage.1160575",
+        "image": "https://cdn.miracleparade.com/icons/60575_P_eyedec_16shishangheimaoyanmojing_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Donut de Cem Frutas",
+        "id": "recipe.2010323",
+        "image": "https://cdn.miracleparade.com/icons/2010323_GameplayEntity_Cook_baiguotiantianquan_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Caixa de Experimentos Abacaternura",
+        "id": "furniture.2244",
+        "image": "https://cdn.miracleparade.com/icons/2244_Furn_1103shouna_guoguoleshiyanxiang_b.webp",
+        "detail": ""
+      }
+    ],
+    "likedGiftsEntries": [
+      {
+        "name": "Lã",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Madeira",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Verde",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Árvore Frutífera",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Decoração rural",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "dislikedGiftsEntries": [
+      {
+        "name": "Grama Silvestre",
+        "id": "forage.50000",
+        "image": "https://cdn.miracleparade.com/icons/50000_Item_299Qita_zacaoxianwei_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Material Escolar",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "shopsEntries": []
+  },
+  {
+    "id": "neighbor.1019",
+    "name": "Heyu",
+    "image": "https://cdn.miracleparade.com/icons/Img_Common_Npc_Avatar1019.webp",
+    "full": "https://cdn.miracleparade.com/icons/full/Img_Common_Npc_Avatar1019.png",
+    "description": "Heyu é o dono da pousada de fontes termais do planeta. Ele vem de um clã que navega para o sul todos os anos para fugir do frio do inverno, e se estabeleceu para abrir um lugar onde os hóspedes possam relaxar na água e descansar. É cortês, tranquilo e fica mais feliz quando outra pessoa faz o trabalho pesado. Você pode conhecê-lo no mapa estelar de Hexia.",
+    "birthday": {
+      "day": 15,
+      "month": 2
+    },
+    "pronouns": "he",
+    "galaxy": "Hexia",
+    "unlock": null,
+    "shops": [],
+    "lovedGifts": [
+      "furniture.2417",
+      "recipe.2010075",
+      "furniture.2289",
+      "forage.50367"
+    ],
+    "likedGifts": [],
+    "dislikedGifts": [],
+    "supplement": [
+      {
+        "title": "Níveis de afinidade e recompensas de Heyu",
+        "fields": [
+          [
+            "Nv. 1",
+            "Tarefa de afinidade: Reencontre o vizinho no Mar Estelar"
+          ],
+          [
+            "Nv. 2",
+            "Tarefa de afinidade: \"Como meu coração desejava\""
+          ],
+          [
+            "Nv. 3",
+            "Tarefa de afinidade: \"Chuva de pétalas de neve\""
+          ],
+          [
+            "Nv. 4",
+            "Tarefa de afinidade: \"O vento sempre vem\""
+          ],
+          [
+            "Nv. 5",
+            "Tarefa de afinidade: \"Se tenho compaixão\""
+          ],
+          [
+            "Nv. 6",
+            "Tarefa de afinidade: \"Piscina de águas quentes\""
+          ],
+          [
+            "Nv. 7",
+            "Tarefa de afinidade: Te desejo isso, sempre"
+          ]
+        ]
+      },
+      {
+        "title": "Presentes de Heyu",
+        "fields": [
+          [
+            "Quando vocês se conhecem",
+            "—"
+          ],
+          [
+            "Presente de Aniversário do Heyu",
+            "No aniversário, em 15 de fevereiro"
+          ],
+          [
+            "Presente de Aniversário do Heyu",
+            "No aniversário, em 15 de fevereiro"
+          ],
+          [
+            "Conjunto BFF Bondade sem Fim",
+            "Conjunto combinando com Heyu"
+          ],
+          [
+            "Refogado de Berinjela, Batata e Pimentão",
+            "A receita dele, compartilhada com você"
+          ]
+        ]
+      },
+      {
+        "title": "Jornada de Heyu",
+        "fields": [
+          [
+            "15 metas com Heyu. Completar todas dá",
+            "2.200 Pegadas e 40 Brotos de Luca ."
+          ],
+          [
+            "Primeiro encontro · Um encontro por acaso",
+            "O que fazer: Conheça Heyu pela primeira vez\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Pequeno gesto",
+            "O que fazer: Enviar presentes para Heyu\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Presentes · Toque especial",
+            "O que fazer: Enviar presentes para Heyu\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Presentes · Feito para você",
+            "O que fazer: Enviar presentes para Heyu\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pedidos dos vizinhos · Prestatividade",
+            "O que fazer: Conclua 2 pedidos de vizinhos de Heyu.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Atenção aos detalhes",
+            "O que fazer: Conclua 20 pedidos de vizinhos de Heyu.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pedidos dos vizinhos · Dedicação total",
+            "O que fazer: Conclua 50 pedidos de vizinhos de Heyu.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Pousos na Astroilha · De mãos dadas",
+            "O que fazer: Pouse na astroilha com Heyu 3 vezes.\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Em sintonia",
+            "O que fazer: Pouse na astroilha com Heyu 20 vezes.\nRecompensa: 300 Pegada"
+          ],
+          [
+            "Pousos na Astroilha · Unidos como um só",
+            "O que fazer: Pouse na astroilha com Heyu 50 vezes.\nRecompensa: 10 Broto de Luca"
+          ],
+          [
+            "Conversas · Afinidade imediata",
+            "O que fazer: Comece 10 conversas com Heyu\nRecompensa: 100 Pegada"
+          ],
+          [
+            "Conversas · Sem segredos",
+            "O que fazer: Comece 30 conversas com Heyu\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Conversas sinceras",
+            "O que fazer: Comece 50 conversas com Heyu\nRecompensa: 200 Pegada"
+          ],
+          [
+            "Conversas · Coração a coração",
+            "O que fazer: Comece 100 conversas com Heyu\nRecompensa: 400 Pegada"
+          ],
+          [
+            "Conversas · Espíritos irmãos",
+            "O que fazer: Comece 150 conversas com Heyu\nRecompensa: 10 Broto de Luca"
+          ]
+        ]
+      },
+      {
+        "title": "Casa de Heyu",
+        "fields": [
+          [
+            "Etapa 1 — Quiosque de Capim de Heyu",
+            "Quintal: 5 × 4\nInterior: 6 × 6\nComo conseguir: Alcance o nível de afinidade 3 com Heyu."
+          ],
+          [
+            "Etapa 2 — Chalé dos Pinheiros do Heyu",
+            "Quintal: 5 × 4\nInterior: 8 × 8\nComo conseguir: Depois de descobrir o recanto do Heyu, encontre ele no dia seguinte e converse sobre as impressões dele em relação às mudanças na casa.\nMateriais necessários\n• 15 × Tronco\n• 10 × Madeira de Pinheiro Gelado\n• 10 × Resina\n• 1 × Projeto do Chalé dos Pinheiros"
+          ],
+          [
+            "A casa dos sonhos dele",
+            "O brilho da lua entre os pinheiros ilumina as quatro estações. Quando a neve do inverno abraça as ameixeiras vermelhas, talvez as fontes termais sejam onde o Heyu encontra paz."
+          ],
+          [
+            "Pátio dos cinco sabores",
+            "Nível: Ritmo fácil\nO que ele pede: Harmonizar os cinco sabores traz saúde e longevidade... o mesmo vale para o lar.\nDesbloqueia: A partir da afinidade Nv. 6, depois que a casa dele for melhorada"
+          ],
+          [
+            "Jardim das montanhas dormentes",
+            "Nível: Ritmo difícil\nO que ele pede: A névoa das montanhas mudam a cada estação. As colinas ficam sombrias e desoladas no inverno, repousando em silêncio sob o frio cortante. “Uma casa fofinha... com um azul como o céu. Móveis feitos de tecido, macios, como se estivesse nas nuvens.”\nDesbloqueia: Depois que o Pátio dos cinco sabores for concluído com 3 estrelas"
+          ]
+        ]
+      },
+      {
+        "title": "Cartas de Heyu",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• Presente do coração\n• Um presente meio a meio\n• Presente natural\n• Um ano, um presente\n• Objetos do destino\n• Carta da pousada de fontes termais\n• Convite da pousada de fontes termais\n• Que os anos passem, e nossa amizade dure para sempre\n• Uma conexão perene\n• Um encontro desejado\n• Um aniversário animado depois de tanto tempo\n• Bolo de aniversário a postos"
+          ]
+        ]
+      },
+      {
+        "title": "A história de Heyu",
+        "fields": [
+          [
+            "📖 Detalhes",
+            "• 1. Não diga que a primavera chegou e que você já partiu\n• 2. Quando a lua clara iluminará meu retorno?\n• 3. Paisagens imutáveis, rostos familiares\n• 4. Beleza sob o luar, entre as árvores\n• Todo ano, no final do outono, o povo da tribo parte em direção ao sul quente para passar o inverno. Ano após ano, eles vão e voltam, sem parar, em busca de um lar. Esse ano não seria diferente. No pavilhão das flores de ameixa, a lareira ardia com força. O pequeno jovem estava envolto em um manto felpudo, encolhido num cantinho, como uma pedra de jade macia e quente ao toque. Os irmãos e as irmãs, mais velhos, estavam ocupados arrumando as malas para a viagem ao sul, mas sempre que passavam por ali, paravam para trocar algumas palavras com ele."
+          ]
+        ]
+      }
+    ],
+    "sourceUrl": "https://gameta.gg/petit-planet/pt/neighbors/heyu/",
+    "origin": "Planeta de Heyu, Hexia",
+    "routine": "",
+    "traits": "• Entusiasta da mineração\n• Entusiasta de cortar árvore\n• Pesca\n• Captura de insetos\n• Explorar a praia\n• Especialista em colheita",
+    "friends": "Dorjelang",
+    "meet": "Você pode conhecê-lo no mapa estelar de Hexia.",
+    "lovedGiftsEntries": [
+      {
+        "name": "Conjunto de Caligrafia da Grua da Longevidade",
+        "id": "furniture.2417",
+        "image": "https://cdn.miracleparade.com/icons/2417_Furn_1605zhuomian_buzhihanmeishufazu_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Refogado de Berinjela, Batata e Pimentão",
+        "id": "recipe.2010075",
+        "image": "https://cdn.miracleparade.com/icons/2010075_GameplayEntity_Cook_disanxian_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Fogão de Chá de Lazer",
+        "id": "furniture.2289",
+        "image": "https://cdn.miracleparade.com/icons/2289_Furn_1606dimian_dexianchalu_b.webp",
+        "detail": ""
+      },
+      {
+        "name": "Semente de Pinheiro Acolhedor",
+        "id": "forage.50367",
+        "image": "https://cdn.miracleparade.com/icons/50367_Item_206SeedRes_yingkesongzhongzi_b.webp",
+        "detail": ""
+      }
+    ],
+    "likedGiftsEntries": [
+      {
+        "name": "Branco",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Preto",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Sobremesas",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Banheira",
+        "id": null,
+        "image": null,
+        "detail": ""
+      },
+      {
+        "name": "Elemento Aquático",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "dislikedGiftsEntries": [
+      {
+        "name": "Prato de Carne",
+        "id": null,
+        "image": null,
+        "detail": ""
+      }
+    ],
+    "shopsEntries": []
+  }
+]

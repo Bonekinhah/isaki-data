@@ -1,0 +1,492 @@
+[
+  {
+    "id": "0",
+    "title": "Como jogar o Jogo de interação com vizinhos?",
+    "category": "Interação com vizinhos",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-play-neighbor-minigames/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "1",
+    "title": "Como conversar com a Nala no Café Selvagem em Petit Planet",
+    "category": "Amigos e conexão",
+    "url": "https://gameta.gg/petit-planet/pt/guides/nalo-and-cafe-untamed/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "2",
+    "title": "Como conversar com outras pessoas?",
+    "category": "Amigos e conexão",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-chat-with-others/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "3",
+    "title": "Como fazer amigos?",
+    "category": "Amigos e conexão",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-make-friends/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "4",
+    "title": "Como jogar os jogos do Bazar Galáctico?",
+    "category": "Amigos e conexão",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-play-galactic-bazaar-games/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "5",
+    "title": "Como se tornar Amigos Próximos em Petit Planet",
+    "category": "Amigos e conexão",
+    "url": "https://gameta.gg/petit-planet/pt/guides/best-friends-and-close-friends/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "6",
+    "title": "Como usar o Bazar Galáctico?",
+    "category": "Amigos e conexão",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-use-the-galactic-bazaar/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "7",
+    "title": "Como visitar outros jogadores?",
+    "category": "Amigos e conexão",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-visit-other-players/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "8",
+    "title": "Dá para trocar ou dar itens de presente em Petit Planet?",
+    "category": "Amigos e conexão",
+    "url": "https://gameta.gg/petit-planet/pt/guides/can-you-trade-or-gift-items/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "9",
+    "title": "Sobre Eloquência e Aquisição",
+    "category": "Amigos e conexão",
+    "url": "https://gameta.gg/petit-planet/pt/guides/what-is-pitch-and-profit/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "10",
+    "title": "Como aumentar a Avaliação de Casa em Petit Planet",
+    "category": "Decoração e Construção",
+    "url": "https://gameta.gg/petit-planet/pt/guides/home-rating/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "11",
+    "title": "Como decorar minha casa?",
+    "category": "Decoração e Construção",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-decorate-your-house/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "12",
+    "title": "Como montar um recanto?",
+    "category": "Decoração e Construção",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-set-up-a-vignette/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "13",
+    "title": "Como usar projetos estelares?",
+    "category": "Decoração e Construção",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-use-blueprints/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "14",
+    "title": "Como usar a Planetaria?",
+    "category": "Decoração e Construção",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-use-planetmaker/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "15",
+    "title": "Como usar o modo de seleção múltipla?",
+    "category": "Decoração e Construção",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-use-multi-select-mode/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "16",
+    "title": "Como construir o planeta usando o modo de terreno?",
+    "category": "Decoração e Construção",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-use-terrain-mode/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "17",
+    "title": "Desbloquear a terraformação e mover casas em Petit Planet",
+    "category": "Decoração e Construção",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-unlock-terraforming/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "18",
+    "title": "Como cultivar flores?",
+    "category": "Cultivo e Plantações",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-breed-flowers/",
+    "date": "Atualizado em 10 de dez. de 2026"
+  },
+  {
+    "id": "19",
+    "title": "Como cultivar plantações?",
+    "category": "Cultivo e Plantações",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-plant-and-grow-crops/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "20",
+    "title": "Como usar fertilizantes?",
+    "category": "Cultivo e Plantações",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-use-fertilizer/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "21",
+    "title": "Como cultivar plantações especiais?",
+    "category": "Cultivo e Plantações",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-grow-special-crops/",
+    "date": "Atualizado em 10 de dez. de 2026"
+  },
+  {
+    "id": "22",
+    "title": "Brotos de Luca em Petit Planet: para que servem e como obter",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/what-are-lucasprouts-for/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "23",
+    "title": "Como conseguir Apitos Marítimos em Petit Planet",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-get-sea-whistles/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "24",
+    "title": "Como ganhar dindins?",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-make-money/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "25",
+    "title": "Como me mover, coletar itens e explorar?",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-move-and-pick-up-items/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "26",
+    "title": "Como tirar fotos?",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-take-photos/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "27",
+    "title": "Como trocar roupa, cabelo e olhos em Petit Planet",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-change-clothes-hair-and-eyes/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "28",
+    "title": "Como usar minhas ferramentas?",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-use-tools/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "29",
+    "title": "Como usar as Notas?",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-use-memo/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "30",
+    "title": "Como usar móveis e guardar itens?",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-use-furniture-and-store-items/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "31",
+    "title": "Dá para mudar o nome do planeta em Petit Planet?",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-change-planet-name/",
+    "date": "Atualizado em 10 de dez. de 2026"
+  },
+  {
+    "id": "32",
+    "title": "Gacha de Petit Planet: como funciona e como desbloquear",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/gacha/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "33",
+    "title": "Hexia ou Taffeh: qual planeta escolher em Petit Planet",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/hexia-or-taffeh/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "34",
+    "title": "Horário do reset diário de Petit Planet e o que reinicia",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/daily-reset-time/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "35",
+    "title": "Moedas de Petit Planet e como conseguir cada uma",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/petit-planet-currencies/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "36",
+    "title": "Petit Planet Pegadas Diárias: tarefas diárias e login",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/daily-footprints/",
+    "date": "Atualizado em 10 de dez. de 2026"
+  },
+  {
+    "id": "37",
+    "title": "Petit Planet: dicas para iniciantes e checklist do dia 1",
+    "category": "Funções básicas",
+    "url": "https://gameta.gg/petit-planet/pt/guides/beginner-guide-first-days/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "38",
+    "title": "Como aumentar a afinidade com os vizinhos?",
+    "category": "Interação com vizinhos",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-raise-your-bond-with-a-neighbor/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "39",
+    "title": "Como conseguir a expressão Sorridente em Petit Planet",
+    "category": "Interação com vizinhos",
+    "url": "https://gameta.gg/petit-planet/pt/guides/smiley-expression-photo/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "40",
+    "title": "Como convidar um vizinho para se mudar para meu planeta?",
+    "category": "Interação com vizinhos",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-invite-neighbors-to-your-planet/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "41",
+    "title": "Como posso cooperar com o Msafiri em expedições?",
+    "category": "Interação com vizinhos",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-partner-with-msafiri-on-an-expedition/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "42",
+    "title": "Como adivinhar e abrir pedras com a Rebella?",
+    "category": "Interação com vizinhos",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-crack-stones-with-rebella/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "43",
+    "title": "Como sugerir roupas aos vizinhos?",
+    "category": "Interação com vizinhos",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-suggest-outfits-to-neighbors/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "44",
+    "title": "Como fazer um duelo de Wing Chun com a Manna?",
+    "category": "Interação com vizinhos",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-challenge-manna-to-wing-chun-sparring/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "45",
+    "title": "Como usar o Mi Decora?",
+    "category": "Interação com vizinhos",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-use-homi-decor/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "46",
+    "title": "O que são o Diário e o Papel de Presente Estrelar?",
+    "category": "Interação com vizinhos",
+    "url": "https://gameta.gg/petit-planet/pt/guides/shared-diary-and-wishing-star-wrap/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "47",
+    "title": "Guia de presentes para vizinhos de Petit Planet",
+    "category": "Interação com vizinhos",
+    "url": "https://gameta.gg/petit-planet/pt/guides/neighbor-gift-guide/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "48",
+    "title": "Clima em Petit Planet e como conseguir neve",
+    "category": "Natureza e Coleta",
+    "url": "https://gameta.gg/petit-planet/pt/guides/weather-and-snow/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "49",
+    "title": "Como jogar bola de neve?",
+    "category": "Natureza e Coleta",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-play-with-snowballs/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "50",
+    "title": "Como conseguir mais Âncoras Estelares em Petit Planet",
+    "category": "Natureza e Coleta",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-get-star-anchors/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "51",
+    "title": "Como conseguir resina, bambu e madeira em Petit Planet",
+    "category": "Natureza e Coleta",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-get-tree-sap/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "52",
+    "title": "Como doar para a Omnigaleria em Petit Planet",
+    "category": "Natureza e Coleta",
+    "url": "https://gameta.gg/petit-planet/pt/guides/omni-gallery-donations/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "53",
+    "title": "Como explorar a praia?",
+    "category": "Natureza e Coleta",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-go-beachcombing/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "54",
+    "title": "Como pegar insetos e criaturas?",
+    "category": "Natureza e Coleta",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-catch-insects/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "55",
+    "title": "Como pegar lagosta e peixes raros em Petit Planet",
+    "category": "Natureza e Coleta",
+    "url": "https://gameta.gg/petit-planet/pt/guides/rare-fish-and-lobsters/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "56",
+    "title": "Como pescar?",
+    "category": "Natureza e Coleta",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-fish/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "57",
+    "title": "Como resolver os enigmas das astroilhas em Petit Planet",
+    "category": "Natureza e Coleta",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-solve-islet-puzzles/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "58",
+    "title": "Índice da Astroilha e astroilhas esgotadas em Petit Planet",
+    "category": "Natureza e Coleta",
+    "url": "https://gameta.gg/petit-planet/pt/guides/islet-health-and-depleted-islets/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "59",
+    "title": "Como posso ajustar os horários de iluminação solar de um planeta?",
+    "category": "Rotina",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-adjust-the-planets-daylight-hours/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "60",
+    "title": "Como cozinhar?",
+    "category": "Rotina",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-cook/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "61",
+    "title": "Como explorar o Mar Estelar?",
+    "category": "Rotina",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-explore-the-starsea/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "62",
+    "title": "Como fazer a dança da lagosta?",
+    "category": "Rotina",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-do-the-lobster-dance/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "63",
+    "title": "Como fazer macarrão em Petit Planet",
+    "category": "Rotina",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-make-noodles/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "64",
+    "title": "Como usar frutas Luca para decorar o planeta?",
+    "category": "Rotina",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-use-luca-fruits-on-your-planet/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "65",
+    "title": "Como usar InspiraCards?",
+    "category": "Rotina",
+    "url": "https://gameta.gg/petit-planet/pt/guides/how-to-use-an-inspo-card/",
+    "date": "Atualizado em 3 de dez. de 2026"
+  },
+  {
+    "id": "66",
+    "title": "Como Chegar ao Nível de Culinária 4 e Proficiência no Petit Planet",
+    "category": "Rotina",
+    "url": "https://gameta.gg/petit-planet/pt/guides/chef-level-4/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "67",
+    "title": "O que vender por mais Dindim em Petit Planet",
+    "category": "Rotina",
+    "url": "https://gameta.gg/petit-planet/pt/guides/best-things-to-sell-for-dough/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "68",
+    "title": "Petit Planet: Aventura Invernal e Passe de Viagem",
+    "category": "Rotina",
+    "url": "https://gameta.gg/petit-planet/pt/guides/season-of-snowfall-travel-pass/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  },
+  {
+    "id": "69",
+    "title": "Vender móveis pelo melhor preço ao Glenn em Petit Planet",
+    "category": "Rotina",
+    "url": "https://gameta.gg/petit-planet/pt/guides/sell-furniture-to-glenn/",
+    "date": "Atualizado em 7 de dez. de 2026"
+  }
+]
