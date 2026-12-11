@@ -6,7 +6,7 @@ on:
       pesquisar:
         description: 'Pesquisar novos codigos na internet'
         type: boolean
-        default: false
+        default: true
   schedule:
     - cron: '17 */2 * * *'
 
@@ -26,32 +26,25 @@ jobs:
         run: |
           python3 - <<'PY'
           import json
-
           with open("codes.json", encoding="utf-8") as arquivo:
               codigos = json.load(arquivo)
-
           assert isinstance(codigos, list)
           assert len(codigos) > 0
-
           ids = [codigo["id"] for codigo in codigos]
           assert len(ids) == len(set(ids)), "Codigos duplicados"
-
           print("Isaki Cloud funcionando!")
           print(f"Total de codigos: {len(codigos)}")
-
-          for codigo in codigos:
-              print(codigo["id"])
           PY
 
       - name: Verificar script de pesquisa
         run: python3 -m py_compile scripts/atualizar_codigos.py
 
       - name: Pesquisar novos codigos
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.pesquisar }}
+        if: ${{ github.event_name == 'schedule' || inputs.pesquisar }}
         run: python3 scripts/atualizar_codigos.py
 
       - name: Salvar candidatos para analise
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.pesquisar }}
+        if: ${{ github.event_name == 'schedule' || inputs.pesquisar }}
         uses: actions/upload-artifact@v4
         with:
           name: candidatos-isaki
