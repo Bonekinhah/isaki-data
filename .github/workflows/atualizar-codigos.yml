@@ -1,0 +1,39 @@
+name: Isaki Cloud - AutoSync
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */2 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  verificar-codigos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Baixar banco de dados
+        uses: actions/checkout@v4
+
+      - name: Verificar banco de codigos
+        run: |
+          python3 - <<'PY'
+          import json
+
+          with open("codes.json", encoding="utf-8") as arquivo:
+              codigos = json.load(arquivo)
+
+          assert isinstance(codigos, list)
+          assert len(codigos) > 0
+
+          ids = [codigo["id"] for codigo in codigos]
+          assert len(ids) == len(set(ids)), "Codigos duplicados"
+
+          print("Isaki Cloud funcionando!")
+          print(f"Total de codigos: {len(codigos)}")
+
+          for codigo in codigos:
+              print(codigo["id"])
+          PY
