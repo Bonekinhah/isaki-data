@@ -1,82 +1,626 @@
 [
-    {
+  {
     "id": "8BPTGJZNWM8Z",
     "recompensas": "Dindim ×50",
-    "expira_em": null
+    "expira_em": null,
+    "recompensas_i18n": {
+      "pt": "Dindim ×50",
+      "en": "Dough ×50",
+      "es": "Monedas ×50"
+    },
+    "reward_items": [
+      {
+        "item_id": "dough",
+        "original_name": "Dindim",
+        "quantity": 50,
+        "names": {
+          "pt": "Dindim",
+          "en": "Dough",
+          "es": "Monedas"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Dindim ×50"
   },
   {
     "id": "PTPLCOZYGIFT",
-    "recompensas": "Curio Sea Whistles ×5 (nome PT-BR a confirmar)",
-    "expira_em": "2027-01-05T15:59:00+00:00"
+    "recompensas": "Apito Estelar ×5",
+    "expira_em": "2027-01-05T15:59:00+00:00",
+    "recompensas_i18n": {
+      "pt": "Apito Estelar ×5",
+      "en": "Curio Sea Whistle ×5",
+      "es": "Curiosilbato marino ×5"
+    },
+    "reward_items": [
+      {
+        "item_id": "curio_sea_whistle",
+        "original_name": "Curio Sea Whistles",
+        "quantity": 5,
+        "names": {
+          "pt": "Apito Estelar",
+          "en": "Curio Sea Whistle",
+          "es": "Curiosilbato marino"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Curio Sea Whistles ×5"
   },
   {
     "id": "PTPL1204LIFE3",
-    "recompensas": "Recompensas a confirmar",
-    "expira_em": null
+    "recompensas": "Quartzo ×3",
+    "expira_em": null,
+    "recompensas_i18n": {
+      "pt": "Quartzo ×3",
+      "en": "Quartz ×3",
+      "es": "Cuarzo ×3"
+    },
+    "reward_items": [
+      {
+        "item_id": "quartz",
+        "original_name": "Quartz",
+        "quantity": 3,
+        "names": {
+          "pt": "Quartzo",
+          "en": "Quartz",
+          "es": "Cuarzo"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Quartz ×3",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "PTPL1204PLANET",
-    "recompensas": "Recompensas a confirmar",
-    "expira_em": null
+    "recompensas": "Concha Quebrada ×10; Dindim ×100",
+    "expira_em": null,
+    "recompensas_i18n": {
+      "pt": "Concha Quebrada ×10; Dindim ×100",
+      "en": "Broken Seashell ×10; Dough ×100",
+      "es": "Concha quebrada ×10; Monedas ×100"
+    },
+    "reward_items": [
+      {
+        "item_id": "broken_seashell",
+        "original_name": "Broken Seashells",
+        "quantity": 10,
+        "names": {
+          "pt": "Concha Quebrada",
+          "en": "Broken Seashell",
+          "es": "Concha quebrada"
+        }
+      },
+      {
+        "item_id": "dough",
+        "original_name": "Dough",
+        "quantity": 100,
+        "names": {
+          "pt": "Dindim",
+          "en": "Dough",
+          "es": "Monedas"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Broken Seashells ×10, Dough ×100",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "PTPL1204WINX",
-    "recompensas": "Recompensas a confirmar",
-    "expira_em": null
+    "recompensas": "Dindim ×100; Tronco ×10",
+    "expira_em": null,
+    "recompensas_i18n": {
+      "pt": "Dindim ×100; Tronco ×10",
+      "en": "Dough ×100; Raw Timber ×10",
+      "es": "Monedas ×100; Leña ×10"
+    },
+    "reward_items": [
+      {
+        "item_id": "dough",
+        "original_name": "Dough",
+        "quantity": 100,
+        "names": {
+          "pt": "Dindim",
+          "en": "Dough",
+          "es": "Monedas"
+        }
+      },
+      {
+        "item_id": "raw_timber",
+        "original_name": "Raw Timber",
+        "quantity": 10,
+        "names": {
+          "pt": "Tronco",
+          "en": "Raw Timber",
+          "es": "Leña"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Dough ×100, Raw Timber ×10",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "PTPL1204MIRALA",
-    "recompensas": "Recompensas a confirmar",
-    "expira_em": null
+    "recompensas": "Dindim ×100; Lasca de Madeira ×10",
+    "expira_em": null,
+    "recompensas_i18n": {
+      "pt": "Dindim ×100; Lasca de Madeira ×10",
+      "en": "Dough ×100; Broken Wood ×10",
+      "es": "Monedas ×100; Madera quebrada ×10"
+    },
+    "reward_items": [
+      {
+        "item_id": "dough",
+        "original_name": "Dough",
+        "quantity": 100,
+        "names": {
+          "pt": "Dindim",
+          "en": "Dough",
+          "es": "Monedas"
+        }
+      },
+      {
+        "item_id": "broken_wood",
+        "original_name": "Broken Wood",
+        "quantity": 10,
+        "names": {
+          "pt": "Lasca de Madeira",
+          "en": "Broken Wood",
+          "es": "Madera quebrada"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Dough ×100, Broken Wood ×10",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "PTPL1204LOOPY",
-    "recompensas": "Recompensas a confirmar",
-    "expira_em": null
+    "recompensas": "Minério de Ferro ×2; Dindim ×100",
+    "expira_em": null,
+    "recompensas_i18n": {
+      "pt": "Minério de Ferro ×2; Dindim ×100",
+      "en": "Iron Ore ×2; Dough ×100",
+      "es": "Mena de hierro ×2; Monedas ×100"
+    },
+    "reward_items": [
+      {
+        "item_id": "iron_ore",
+        "original_name": "Iron Ore",
+        "quantity": 2,
+        "names": {
+          "pt": "Minério de Ferro",
+          "en": "Iron Ore",
+          "es": "Mena de hierro"
+        }
+      },
+      {
+        "item_id": "dough",
+        "original_name": "Dough",
+        "quantity": 100,
+        "names": {
+          "pt": "Dindim",
+          "en": "Dough",
+          "es": "Monedas"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Iron Ore ×2, Dough ×100",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "PTPL1204LIFESIM",
-    "recompensas": "Recompensas a confirmar",
-    "expira_em": null
+    "recompensas": "Pedra ×8",
+    "expira_em": null,
+    "recompensas_i18n": {
+      "pt": "Pedra ×8",
+      "en": "Stone ×8",
+      "es": "Piedra ×8"
+    },
+    "reward_items": [
+      {
+        "item_id": "stone",
+        "original_name": "Stone",
+        "quantity": 8,
+        "names": {
+          "pt": "Pedra",
+          "en": "Stone",
+          "es": "Piedra"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Stone ×8",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "PTPL1204GA",
-    "recompensas": "Dindim ×100; Lasca de Madeira ×10; Pedra ×8",
-    "expira_em": null
+    "recompensas": "Lasca de Madeira ×10; Pedra ×8; Dindim ×100",
+    "expira_em": null,
+    "recompensas_i18n": {
+      "pt": "Lasca de Madeira ×10; Pedra ×8; Dindim ×100",
+      "en": "Broken Wood ×10; Stone ×8; Dough ×100",
+      "es": "Madera quebrada ×10; Piedra ×8; Monedas ×100"
+    },
+    "reward_items": [
+      {
+        "item_id": "broken_wood",
+        "original_name": "Broken Wood",
+        "quantity": 10,
+        "names": {
+          "pt": "Lasca de Madeira",
+          "en": "Broken Wood",
+          "es": "Madera quebrada"
+        }
+      },
+      {
+        "item_id": "stone",
+        "original_name": "Stone",
+        "quantity": 8,
+        "names": {
+          "pt": "Pedra",
+          "en": "Stone",
+          "es": "Piedra"
+        }
+      },
+      {
+        "item_id": "dough",
+        "original_name": "Dough",
+        "quantity": 100,
+        "names": {
+          "pt": "Dindim",
+          "en": "Dough",
+          "es": "Monedas"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Broken Wood ×10, Stone ×8, Dough ×100",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "PTPL1204SMURFS",
     "recompensas": "Madeira Flamejante ×10; Dindim ×100",
-    "expira_em": "2027-02-24T15:59:00+00:00"
+    "expira_em": "2027-02-24T15:59:00+00:00",
+    "recompensas_i18n": {
+      "pt": "Madeira Flamejante ×10; Dindim ×100",
+      "en": "Flamewood ×10; Dough ×100",
+      "es": "Maderardiente ×10; Monedas ×100"
+    },
+    "reward_items": [
+      {
+        "item_id": "flamewood",
+        "original_name": "Flamewood",
+        "quantity": 10,
+        "names": {
+          "pt": "Madeira Flamejante",
+          "en": "Flamewood",
+          "es": "Maderardiente"
+        }
+      },
+      {
+        "item_id": "dough",
+        "original_name": "Dough",
+        "quantity": 100,
+        "names": {
+          "pt": "Dindim",
+          "en": "Dough",
+          "es": "Monedas"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Flamewood ×10, Dough ×100",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "PTPL1204CHIITAN",
-    "recompensas": "Quartzo ×2; Dindim ×100",
-    "expira_em": null
+    "recompensas": "Dindim ×100; Quartzo ×2",
+    "expira_em": null,
+    "recompensas_i18n": {
+      "pt": "Dindim ×100; Quartzo ×2",
+      "en": "Dough ×100; Quartz ×2",
+      "es": "Monedas ×100; Cuarzo ×2"
+    },
+    "reward_items": [
+      {
+        "item_id": "dough",
+        "original_name": "Dough",
+        "quantity": 100,
+        "names": {
+          "pt": "Dindim",
+          "en": "Dough",
+          "es": "Monedas"
+        }
+      },
+      {
+        "item_id": "quartz",
+        "original_name": "Quartz",
+        "quantity": 2,
+        "names": {
+          "pt": "Quartzo",
+          "en": "Quartz",
+          "es": "Cuarzo"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Dough ×100, Quartz ×2",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "PTPL1204MUFFIN",
-    "recompensas": "Dindim ×100; Lasca de Madeira ×10",
-    "expira_em": null
+    "recompensas": "Lasca de Madeira ×10; Dindim ×100",
+    "expira_em": null,
+    "recompensas_i18n": {
+      "pt": "Lasca de Madeira ×10; Dindim ×100",
+      "en": "Broken Wood ×10; Dough ×100",
+      "es": "Madera quebrada ×10; Monedas ×100"
+    },
+    "reward_items": [
+      {
+        "item_id": "broken_wood",
+        "original_name": "Broken Wood",
+        "quantity": 10,
+        "names": {
+          "pt": "Lasca de Madeira",
+          "en": "Broken Wood",
+          "es": "Madera quebrada"
+        }
+      },
+      {
+        "item_id": "dough",
+        "original_name": "Dough",
+        "quantity": 100,
+        "names": {
+          "pt": "Dindim",
+          "en": "Dough",
+          "es": "Monedas"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Broken Wood ×10, Dough ×100",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "PTPL1204COZY",
     "recompensas": "Quartzo ×3; Broto de Luca ×60",
-    "expira_em": "2027-02-24T15:59:00+00:00"
+    "expira_em": "2027-02-24T15:59:00+00:00",
+    "recompensas_i18n": {
+      "pt": "Quartzo ×3; Broto de Luca ×60",
+      "en": "Quartz ×3; Lucasprout ×60",
+      "es": "Cuarzo ×3; Lucabrote ×60"
+    },
+    "reward_items": [
+      {
+        "item_id": "quartz",
+        "original_name": "Quartz",
+        "quantity": 3,
+        "names": {
+          "pt": "Quartzo",
+          "en": "Quartz",
+          "es": "Cuarzo"
+        }
+      },
+      {
+        "item_id": "lucasprout",
+        "original_name": "Lucasprout",
+        "quantity": 60,
+        "names": {
+          "pt": "Broto de Luca",
+          "en": "Lucasprout",
+          "es": "Lucabrote"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Quartz ×3, Lucasprout ×60",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "EB6BZW2FK4YV",
     "recompensas": "Apito Marítimo ×1; Broto de Luca ×60",
-    "expira_em": "2027-02-24T15:59:00+00:00"
+    "expira_em": "2027-02-24T15:59:00+00:00",
+    "recompensas_i18n": {
+      "pt": "Apito Marítimo ×1; Broto de Luca ×60",
+      "en": "Sea Whistle ×1; Lucasprout ×60",
+      "es": "Silbato marino ×1; Lucabrote ×60"
+    },
+    "reward_items": [
+      {
+        "item_id": "sea_whistle",
+        "original_name": "Sea Whistle",
+        "quantity": 1,
+        "names": {
+          "pt": "Apito Marítimo",
+          "en": "Sea Whistle",
+          "es": "Silbato marino"
+        }
+      },
+      {
+        "item_id": "lucasprout",
+        "original_name": "Lucasprout",
+        "quantity": 60,
+        "names": {
+          "pt": "Broto de Luca",
+          "en": "Lucasprout",
+          "es": "Lucabrote"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Sea Whistle ×1, Lucasprout ×60",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "CUPTPL1204",
     "recompensas": "Quartzo ×1; Pedra ×10; Dindim ×100",
-    "expira_em": "2027-02-24T15:59:00+00:00"
+    "expira_em": "2027-02-24T15:59:00+00:00",
+    "recompensas_i18n": {
+      "pt": "Quartzo ×1; Pedra ×10; Dindim ×100",
+      "en": "Quartz ×1; Stone ×10; Dough ×100",
+      "es": "Cuarzo ×1; Piedra ×10; Monedas ×100"
+    },
+    "reward_items": [
+      {
+        "item_id": "quartz",
+        "original_name": "Quartz",
+        "quantity": 1,
+        "names": {
+          "pt": "Quartzo",
+          "en": "Quartz",
+          "es": "Cuarzo"
+        }
+      },
+      {
+        "item_id": "stone",
+        "original_name": "Stone",
+        "quantity": 10,
+        "names": {
+          "pt": "Pedra",
+          "en": "Stone",
+          "es": "Piedra"
+        }
+      },
+      {
+        "item_id": "dough",
+        "original_name": "Dough",
+        "quantity": 100,
+        "names": {
+          "pt": "Dindim",
+          "en": "Dough",
+          "es": "Monedas"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Quartz ×1, Stone ×10, Dough ×100",
+    "source_verified_on": "2026-12-10"
   },
   {
     "id": "PTPL1204",
     "recompensas": "Apito Estelar ×10",
-    "expira_em": "2027-01-03T02:00:00+00:00"
+    "expira_em": "2027-01-03T02:00:00+00:00",
+    "recompensas_i18n": {
+      "pt": "Apito Estelar ×10",
+      "en": "Curio Sea Whistle ×10",
+      "es": "Curiosilbato marino ×10"
+    },
+    "reward_items": [
+      {
+        "item_id": "curio_sea_whistle",
+        "original_name": "Curio Sea Whistle",
+        "quantity": 10,
+        "names": {
+          "pt": "Apito Estelar",
+          "en": "Curio Sea Whistle",
+          "es": "Curiosilbato marino"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Curio Sea Whistle ×10",
+    "source_verified_on": "2026-12-10"
+  },
+  {
+    "id": "9ANAGW395R5Z",
+    "expira_em": null,
+    "recompensas": "Broto de Luca ×60",
+    "recompensas_i18n": {
+      "pt": "Broto de Luca ×60",
+      "en": "Lucasprout ×60",
+      "es": "Lucabrote ×60"
+    },
+    "reward_items": [
+      {
+        "item_id": "lucasprout",
+        "original_name": "Lucasprout",
+        "quantity": 60,
+        "names": {
+          "pt": "Broto de Luca",
+          "en": "Lucasprout",
+          "es": "Lucabrote"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Lucasprout ×60",
+    "source_verified_on": "2026-12-25"
+  },
+  {
+    "id": "QB6TGE3Q4R4V",
+    "expira_em": null,
+    "recompensas": "Broto de Luca ×40",
+    "recompensas_i18n": {
+      "pt": "Broto de Luca ×40",
+      "en": "Lucasprout ×40",
+      "es": "Lucabrote ×40"
+    },
+    "reward_items": [
+      {
+        "item_id": "lucasprout",
+        "original_name": "Lucasprout",
+        "quantity": 40,
+        "names": {
+          "pt": "Broto de Luca",
+          "en": "Lucasprout",
+          "es": "Lucabrote"
+        }
+      }
+    ],
+    "translation_pending": [],
+    "reward_original": "Lucasprout ×40",
+    "source_verified_on": "2026-12-24"
+  },
+  {
+    "id": "PEPXMAS1225",
+    "expira_em": null,
+    "recompensas": "Broto de Luca ×40; Recompensa a confirmar",
+    "recompensas_i18n": {
+      "pt": "Broto de Luca ×40; Recompensa a confirmar",
+      "en": "Lucasprout ×40; Green Sparkler",
+      "es": "Lucabrote ×40; Recompensa por confirmar"
+    },
+    "reward_items": [
+      {
+        "item_id": "lucasprout",
+        "original_name": "Lucasprout",
+        "quantity": 40,
+        "names": {
+          "pt": "Broto de Luca",
+          "en": "Lucasprout",
+          "es": "Lucabrote"
+        }
+      },
+      {
+        "item_id": "green_sparkler",
+        "original_name": "Green Sparkler",
+        "quantity": null,
+        "names": {
+          "pt": null,
+          "en": "Green Sparkler",
+          "es": null
+        }
+      }
+    ],
+    "translation_pending": [
+      {
+        "item_id": "green_sparkler",
+        "original_name": "Green Sparkler",
+        "language": "pt"
+      },
+      {
+        "item_id": "green_sparkler",
+        "original_name": "Green Sparkler",
+        "language": "es"
+      }
+    ],
+    "reward_original": "Lucasprout ×40, Green Sparkler",
+    "source_verified_on": "2026-12-24"
   }
 ]
