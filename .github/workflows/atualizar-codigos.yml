@@ -25,7 +25,7 @@ jobs:
 
     steps:
       - name: Baixar banco e scripts
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           persist-credentials: false
 
@@ -51,7 +51,7 @@ jobs:
           git diff --exit-code
 
       - name: Guardar proposta e relatorio
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: petit-codes-proposal
           path: ${{ runner.temp }}/petit-proposal
@@ -76,12 +76,12 @@ jobs:
 
     steps:
       - name: Baixar versao atual do banco
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: main
 
       - name: Recuperar proposta validada
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v7
         with:
           name: petit-codes-proposal
           path: ${{ runner.temp }}/petit-proposal
