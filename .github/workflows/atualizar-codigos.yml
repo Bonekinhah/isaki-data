@@ -1,52 +1,132 @@
-name: Isaki Cloud - AutoSync
+name: Petit Cloud - AutoSync
 
 on:
   workflow_dispatch:
     inputs:
-      pesquisar:
-        description: 'Pesquisar novos codigos na internet'
+      publicar:
+        description: 'Publicar codigos validados'
         type: boolean
-        default: true
+        default: false
+
   schedule:
     - cron: '17 */2 * * *'
 
 permissions:
   contents: read
 
+concurrency:
+  group: petit-cloud-codes
+  cancel-in-progress: false
+
 jobs:
-  verificar-codigos:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Baixar banco e scripts
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Executar testes
+        run: |
+          python3 -B -m unittest discover -s scripts -p 'test_*.py' -v
+
+      - name: Consultar fonte e simular atualizacao
+        run: |
+          python3 -B scripts/live_sync_codes.py \
+            --database codes.json \
+            --output "$RUNNER_TEMP/petit-proposal"
+
+      - name: Validar proposta
+        run: |
+          python3 -B scripts/publish_codes.py \
+            --database codes.json \
+            --proposal "$RUNNER_TEMP/petit-proposal/proposed_codes.json" \
+            --report "$RUNNER_TEMP/petit-proposal/sync_report.json"
+
+          git rev-parse HEAD > "$RUNNER_TEMP/petit-proposal/base_sha.txt"
+
+          git diff --exit-code
+
+      - name: Guardar proposta e relatorio
+        uses: actions/upload-artifact@v4
+        with:
+          name: petit-codes-proposal
+          path: ${{ runner.temp }}/petit-proposal
+          retention-days: 7
+
+  publicar:
+    needs: preparar
+    if: >-
+      ${{
+        github.ref == 'refs/heads/main' &&
+        (
+          (github.event_name == 'workflow_dispatch' && inputs.publicar) ||
+          (github.event_name == 'schedule' && vars.PETIT_CODES_AUTOPUBLISH == 'true')
+        )
+      }}
+
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
+    permissions:
+      contents: write
+
     steps:
-      - name: Baixar banco de dados
+      - name: Baixar versao atual do banco
         uses: actions/checkout@v4
-
-      - name: Verificar banco de codigos
-        run: |
-          python3 - <<'PY'
-          import json
-          with open("codes.json", encoding="utf-8") as arquivo:
-              codigos = json.load(arquivo)
-          assert isinstance(codigos, list)
-          assert len(codigos) > 0
-          ids = [codigo["id"] for codigo in codigos]
-          assert len(ids) == len(set(ids)), "Codigos duplicados"
-          print("Isaki Cloud funcionando!")
-          print(f"Total de codigos: {len(codigos)}")
-          PY
-
-      - name: Verificar script de pesquisa
-        run: python3 -m py_compile scripts/atualizar_codigos.py
-
-      - name: Pesquisar novos codigos
-        if: ${{ github.event_name == 'schedule' || inputs.pesquisar }}
-        run: python3 scripts/atualizar_codigos.py
-
-      - name: Salvar candidatos para analise
-        if: ${{ github.event_name == 'schedule' || inputs.pesquisar }}
-        uses: actions/upload-artifact@v4
         with:
-          name: candidatos-isaki
-          path: candidatos.json
-          retention-days: 7
+          ref: main
+
+      - name: Recuperar proposta validada
+        uses: actions/download-artifact@v4
+        with:
+          name: petit-codes-proposal
+          path: ${{ runner.temp }}/petit-proposal
+
+      - name: Aplicar e publicar somente codigos
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          proposal="$RUNNER_TEMP/petit-proposal"
+
+          if [ "$(git rev-parse HEAD)" != "$(cat "$proposal/base_sha.txt")" ]; then
+            echo "Banco alterado durante a preparacao. Publicacao cancelada."
+            exit 1
+          fi
+
+          python3 -B scripts/publish_codes.py \
+            --database codes.json \
+            --proposal "$proposal/proposed_codes.json" \
+            --report "$proposal/sync_report.json" \
+            --apply
+
+          git diff --check
+
+          changed="$(git diff --name-only)"
+
+          if [ -z "$changed" ]; then
+            echo "Banco atualizado. Nenhuma alteracao necessaria."
+            exit 0
+          fi
+
+          if [ "$changed" != "codes.json" ]; then
+            echo "Alteracao fora do banco de codigos. Publicacao cancelada."
+            exit 1
+          fi
+
+          git add -- codes.json
+
+          if [ "$(git diff --cached --name-only)" != "codes.json" ]; then
+            echo "Arquivos inesperados na publicacao."
+            exit 1
+          fi
+
+          git -c user.name="Petit Cloud Bot" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "cloud: atualiza codigos e recompensas"
+
+          git push origin HEAD:main

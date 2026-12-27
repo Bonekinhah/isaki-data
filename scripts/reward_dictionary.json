@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "required_languages": [
+    "pt",
+    "en",
+    "es"
+  ],
+  "items": {
+    "curio_sea_whistle": {
+      "names": {
+        "pt": "Apito Estelar",
+        "en": "Curio Sea Whistle",
+        "es": "Curiosilbato marino"
+      },
+      "aliases": [
+        "Curio Sea Whistles"
+      ],
+      "status": "localized"
+    },
+    "sea_whistle": {
+      "names": {
+        "pt": "Apito Marítimo",
+        "en": "Sea Whistle",
+        "es": "Silbato marino"
+      },
+      "aliases": [
+        "Sea Whistles"
+      ],
+      "status": "localized"
+    },
+    "lucasprout": {
+      "names": {
+        "pt": "Broto de Luca",
+        "en": "Lucasprout",
+        "es": "Lucabrote"
+      },
+      "aliases": [
+        "Lucasprouts",
+        "Brotos de Luca",
+        "Lucabrotes"
+      ],
+      "status": "localized"
+    },
+    "dough": {
+      "names": {
+        "pt": "Dindim",
+        "en": "Dough",
+        "es": "Monedas"
+      },
+      "aliases": [],
+      "status": "localized"
+    },
+    "quartz": {
+      "names": {
+        "pt": "Quartzo",
+        "en": "Quartz",
+        "es": "Cuarzo"
+      },
+      "aliases": [],
+      "status": "localized"
+    },
+    "stone": {
+      "names": {
+        "pt": "Pedra",
+        "en": "Stone",
+        "es": "Piedra"
+      },
+      "aliases": [
+        "Stones"
+      ],
+      "status": "localized"
+    },
+    "flamewood": {
+      "names": {
+        "pt": "Madeira Flamejante",
+        "en": "Flamewood",
+        "es": "Maderardiente"
+      },
+      "aliases": [],
+      "status": "localized"
+    },
+    "broken_wood": {
+      "names": {
+        "pt": "Lasca de Madeira",
+        "en": "Broken Wood",
+        "es": "Madera quebrada"
+      },
+      "aliases": [],
+      "status": "localized"
+    },
+    "raw_timber": {
+      "names": {
+        "pt": "Tronco",
+        "en": "Raw Timber",
+        "es": "Leña"
+      },
+      "aliases": [],
+      "status": "localized"
+    },
+    "iron_ore": {
+      "names": {
+        "pt": "Minério de Ferro",
+        "en": "Iron Ore",
+        "es": "Mena de hierro"
+      },
+      "aliases": [],
+      "status": "localized"
+    },
+    "broken_seashell": {
+      "names": {
+        "pt": "Concha Quebrada",
+        "en": "Broken Seashell",
+        "es": "Concha quebrada"
+      },
+      "aliases": [
+        "Broken Seashells"
+      ],
+      "status": "localized"
+    },
+    "green_sparkler": {
+      "names": {
+        "pt": null,
+        "en": "Green Sparkler",
+        "es": null
+      },
+      "aliases": [
+        "Green Sparklers"
+      ],
+      "status": "translation_pending"
+    }
+  }
+}
